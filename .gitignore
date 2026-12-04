@@ -1,0 +1,45 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+config.local.json
+*.egg-info/
+build/
+dist/
+
+# 运行期产物（体积大，不入库）
+data/runs/
+data/observations/
+data/vl_upload/
+data/vl_pack.tar
+datasets/data/screenshots/
+datasets/data/raw/
+datasets/data/index/
+datasets/data/rag/
+
+# 本地临时
+*.log
+.idea/
+.vscode/
+*.tmp
+
+# 2026-11-28: 本地运行截图/虚拟环境不入库
+.venv312/
+docs/*.png
+docs/_*.py
+docs/rsi/*.log
+docs/rsi/*.marker
+# 工具临时截图
+tools/*.png
+# 发布用 skill 包（仅保留 zip）
+!dist/
+!dist/arknights-agent-bridge-skill-*.zip
+
+data/state.db
+
+data/memory/
+
+# Local generated indexes & CLI dumps
+data/ops_index.sqlite
+data/doctor-out.json

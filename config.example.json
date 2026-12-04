@@ -1,0 +1,16 @@
+{
+  "dataset_root": "external/arknights-dataset",
+  "maa_project_root": "external/maa-arknights-ai-automation",
+  "mastery_project_root": "external/arknights-bluestacks-mastery",
+  "maa_install_dir": "C:/path/to/MAA-win-x64",
+  "adb_path": "C:/Program Files/BlueStacks_nxt/HD-Adb.exe",
+  "serial": "127.0.0.1:5555",
+  "game_package": "com.hypergryph.arknights",
+  "output_dir": "data/runs",
+  "server": "CN",
+  "timezone": "Asia/Shanghai",
+  "reset_hour": 4,
+  "vision_base_url": "",
+  "vision_model": "",
+  "vision_api_key_env": "ARK_VISION_API_KEY"
+}
