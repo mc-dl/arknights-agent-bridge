@@ -1,0 +1,19 @@
+{
+  "task": "copilot-run",
+  "params": {
+    "file": "C:/Users/<you>/Documents/handoff_log/arknights-agent-bridge/data/copilot/os-ex-8.json",
+    "timeout": 300
+  },
+  "preconditions": [
+    "游戏停在 EX-8 关卡详情页（右下角有『开始行动』）",
+    "MAA GUI 未运行，ADB 未被占用",
+    "理智足够（EX-8 = 20）"
+  ],
+  "authorization": "用户已明确同意打该关卡并消耗理智",
+  "evidence_expected": [
+    "data/runs/<run_id>/artifacts/stdout.log",
+    "callbacks.jsonl 中 chain_completed = true",
+    "游戏内『行动结束』结算截图"
+  ],
+  "on_failure": "读 stdout.log 区分 Missing/编队/页面问题；不要伪造成功"
+}
