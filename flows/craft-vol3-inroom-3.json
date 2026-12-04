@@ -1,0 +1,70 @@
+{
+  "name": "craft-vol3-inroom-3",
+  "description": "已在加工站房间时使用：3批技巧概要·卷3",
+  "steps": [
+    {
+      "action": "tap",
+      "x": 200,
+      "y": 900,
+      "match_mode": "outline",
+      "after_sleep_ms": 1800,
+      "reason": "房间点「点击进行加工」"
+    },
+    {
+      "action": "tap-template",
+      "template": "panel_slot",
+      "threshold": 0.75,
+      "after_sleep_ms": 1600,
+      "reason": "点中央配方槽开列表"
+    },
+    {
+      "action": "tap-template",
+      "template": "cat_skill",
+      "threshold": 0.8,
+      "after_sleep_ms": 1600,
+      "reason": "切技巧概要分类"
+    },
+    {
+      "action": "tap-template",
+      "template": "card_vol3",
+      "threshold": 0.75,
+      "after_sleep_ms": 1800,
+      "reason": "点卷3配方卡"
+    },
+    {
+      "action": "tap-template",
+      "template": "goto_btn",
+      "threshold": 0.8,
+      "after_sleep_ms": 1800,
+      "reason": "详情弹窗跳转加工面板"
+    },
+    {
+      "action": "tap-template",
+      "template": "plus_btn",
+      "threshold": 0.85,
+      "after_sleep_ms": 220,
+      "reason": "份数+1"
+    },
+    {
+      "action": "tap-template",
+      "template": "plus_btn",
+      "threshold": 0.85,
+      "after_sleep_ms": 220,
+      "reason": "份数+1"
+    },
+    {
+      "action": "tap-template",
+      "template": "start_btn",
+      "threshold": 0.8,
+      "after_sleep_ms": 4200,
+      "reason": "开始加工3份"
+    },
+    {
+      "action": "tap-template",
+      "template": "popup_ok",
+      "threshold": 0.8,
+      "after_sleep_ms": 1200,
+      "reason": "关闭获得物资弹窗"
+    }
+  ]
+}

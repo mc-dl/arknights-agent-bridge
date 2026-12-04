@@ -1,0 +1,170 @@
+{
+ "version": 3,
+ "stage_name": "act46side_s04",
+ "difficulty": 3,
+ "minimum_required": "v6.0.0",
+ "doc": {
+  "title": "雪山降临1101 - OS-S-4 - 雪中歌谣",
+  "details": "带落雪防护装置\n如果有帮到你请点一下左下方的视频链接给我点点关注非常感谢，作业有问题可以进作业频道找我，也可以蹲作业点击链接加入 https://pd.qq.com/s/eiod0v17k?b=5\n【【雪山降临1101·复刻】OS-S关全关卡突袭祥核摆完挂机】 https://www.bilibili.com/video/BV1YNyVzpEmc/?share_source=copy_web&vd_source=3c293651269100c758c134921748cb3f"
+ },
+ "opers": [
+  {
+   "name": "丰川祥子",
+   "skill": 3,
+   "skill_usage": 0,
+   "requirements": {
+    "elite": 2,
+    "level": 60,
+    "skill_level": 10,
+    "module": 2,
+    "potentiality": 1
+   }
+  },
+  {
+   "name": "塔露拉",
+   "skill": 3,
+   "requirements": {
+    "elite": 2,
+    "level": 60,
+    "skill_level": 10,
+    "module": -1,
+    "potentiality": 1
+   }
+  },
+  {
+   "name": "冻河",
+   "skill": 2,
+   "skill_usage": 1,
+   "requirements": {
+    "elite": 2,
+    "level": 60,
+    "skill_level": 10,
+    "module": -1,
+    "potentiality": 1
+   }
+  }
+ ],
+ "groups": [
+  {
+   "name": "奶妈",
+   "opers": [
+    {
+     "name": "纯烬艾雅法拉",
+     "skill": 1,
+     "requirements": {
+      "elite": 2,
+      "level": 60,
+      "skill_level": 7,
+      "module": -1,
+      "potentiality": 1
+     }
+    },
+    {
+     "name": "流明",
+     "skill": 1,
+     "requirements": {
+      "elite": 2,
+      "level": 60,
+      "skill_level": 7,
+      "module": -1,
+      "potentiality": 1
+     }
+    },
+    {
+     "name": "芙蓉",
+     "skill": 1,
+     "skill_usage": 1,
+     "requirements": {
+      "elite": 1,
+      "level": 55,
+      "skill_level": 7,
+      "module": -1,
+      "potentiality": 1
+     }
+    },
+    {
+     "name": "安赛尔",
+     "skill": 1,
+     "skill_usage": 1,
+     "requirements": {
+      "elite": 1,
+      "level": 55,
+      "skill_level": 7,
+      "module": -1,
+      "potentiality": 1
+     }
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "type": "SpeedUp"
+  },
+  {
+   "name": "塔露拉",
+   "type": "Deploy",
+   "location": [
+    4,
+    4
+   ],
+   "direction": "Down"
+  },
+  {
+   "name": "丰川祥子",
+   "type": "Deploy",
+   "location": [
+    1,
+    3
+   ],
+   "direction": "Down"
+  },
+  {
+   "costs": 15,
+   "name": "塔露拉",
+   "type": "Skill"
+  },
+  {
+   "costs": 53,
+   "name": "冻河",
+   "type": "Deploy",
+   "location": [
+    3,
+    3
+   ],
+   "direction": "Down"
+  },
+  {
+   "name": "落雪防护装置",
+   "type": "Deploy",
+   "location": [
+    1,
+    3
+   ],
+   "direction": "None"
+  },
+  {
+   "name": "落雪防护装置",
+   "type": "Deploy",
+   "location": [
+    5,
+    1
+   ],
+   "direction": "None"
+  },
+  {
+   "name": "奶妈",
+   "type": "Deploy",
+   "location": [
+    5,
+    3
+   ],
+   "direction": "Left"
+  },
+  {
+   "doc": "如果有帮到你请点一下左下方的视频链接给我点点关注非常感谢，作业有问题可以进作业频道找我，也可以蹲作业点击链接加入 https://pd.qq.com/s/eiod0v17k?b=5",
+   "doc_color": "DeepSkyBlue",
+   "type": "SkillDaemon"
+  }
+ ]
+}

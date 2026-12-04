@@ -1,0 +1,11 @@
+{
+  "name": "home-to-workshop-panel",
+  "description": "主页→环形导航基建→基建总览按标签进加工站→房间点点击进行加工→(面板打开)",
+  "steps": [
+    {"action": "wait", "ms": 1200},
+    {"action": "tap", "x": 325, "y": 55, "match_mode": "outline", "after_sleep_ms": 1200, "reason": "主页点房子按钮开环形导航"},
+    {"action": "tap", "x": 1030, "y": 262, "match_mode": "outline", "after_sleep_ms": 6000, "reason": "环形导航点基建节点并等加载5秒"},
+    {"action": "tap-template", "template": "label_workshop", "threshold": 0.88, "after_sleep_ms": 3500, "reason": "按加工站标签进入加工站"},
+    {"action": "tap", "x": 200, "y": 900, "match_mode": "outline", "after_sleep_ms": 2200, "reason": "房间点「点击进行加工」打开面板"}
+  ]
+}

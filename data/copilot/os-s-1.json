@@ -1,0 +1,75 @@
+{
+ "version": 3,
+ "stage_name": "act46side_s01",
+ "difficulty": 1,
+ "minimum_required": "v6.0.0",
+ "doc": {
+  "title": "雪山降临1101 - OS-S-1 - 打雪仗",
+  "details": "干员均为2903"
+ },
+ "opers": [
+  {
+   "name": "圣聆初雪",
+   "skill": 2,
+   "requirements": {
+    "elite": 2,
+    "level": 60,
+    "skill_level": 10,
+    "module": 2,
+    "potentiality": 1
+   }
+  }
+ ],
+ "groups": [],
+ "actions": [
+  {
+   "type": "SpeedUp"
+  },
+  {
+   "name": "障碍物",
+   "type": "Deploy",
+   "location": [
+    4,
+    4
+   ],
+   "direction": "Left"
+  },
+  {
+   "name": "圣聆初雪",
+   "type": "Deploy",
+   "location": [
+    6,
+    5
+   ],
+   "direction": "Left"
+  },
+  {
+   "name": "障碍物",
+   "type": "Deploy",
+   "location": [
+    9,
+    1
+   ],
+   "direction": "Left"
+  },
+  {
+   "name": "障碍物",
+   "type": "Deploy",
+   "location": [
+    8,
+    3
+   ]
+  },
+  {
+   "name": "障碍物",
+   "type": "Deploy",
+   "location": [
+    4,
+    1
+   ]
+  },
+  {
+   "type": "SkillDaemon"
+  }
+ ]
+}

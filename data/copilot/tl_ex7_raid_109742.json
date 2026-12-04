@@ -1,0 +1,528 @@
+{
+  "version": 3,
+  "stage_name": "act55side_ex07",
+  "difficulty": 3,
+  "minimum_required": "v6.0.0",
+  "doc": {
+    "title": "时间啊，向前！ - TL-EX-7 - 致瓦伊凡小姑娘 - 塔雪双核",
+    "details": "时间啊，向前！ - TL-EX-7 - 致瓦伊凡小姑娘 - 塔雪双核"
+  },
+  "opers": [
+    {
+      "name": "圣聆初雪",
+      "skill": 2,
+      "requirements": {
+        "elite": 2,
+        "level": 60,
+        "skill_level": 10,
+        "module": 2,
+        "potentiality": 1
+      }
+    },
+    {
+      "name": "塔露拉",
+      "skill": 2,
+      "requirements": {
+        "elite": 2,
+        "level": 60,
+        "skill_level": 10
+      }
+    },
+    {
+      "name": "桃金娘",
+      "skill": 1,
+      "skill_usage": 2,
+      "skill_times": 3,
+      "requirements": {
+        "elite": 2,
+        "level": 40,
+        "skill_level": 10,
+        "module": 1,
+        "potentiality": 1
+      }
+    }
+  ],
+  "groups": [
+    {
+      "name": "医疗1",
+      "opers": [
+        {
+          "name": "凯尔希",
+          "requirements": {
+            "elite": 2,
+            "level": 60,
+            "skill_level": 10,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "闪灵",
+          "requirements": {
+            "elite": 2,
+            "level": 60,
+            "skill_level": 10,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "Touch",
+          "requirements": {
+            "elite": 2,
+            "level": 40,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "赫默",
+          "requirements": {
+            "elite": 2,
+            "level": 40,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "华法琳",
+          "requirements": {
+            "elite": 2,
+            "level": 40,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "录武官",
+          "requirements": {
+            "elite": 2,
+            "level": 40,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "苏苏洛",
+          "requirements": {
+            "elite": 1,
+            "level": 60,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "嘉维尔",
+          "requirements": {
+            "elite": 1,
+            "level": 60,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "图耶",
+          "requirements": {
+            "elite": 2,
+            "level": 40,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "亚叶",
+          "requirements": {
+            "elite": 2,
+            "level": 40,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "末药",
+          "requirements": {
+            "elite": 1,
+            "level": 60,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "医疗2",
+      "opers": [
+        {
+          "name": "夜莺",
+          "requirements": {
+            "elite": 2,
+            "level": 60,
+            "skill_level": 10,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "白面鸮",
+          "requirements": {
+            "elite": 2,
+            "level": 40,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "瑰盐",
+          "requirements": {
+            "elite": 2,
+            "level": 40,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "调香师",
+          "requirements": {
+            "elite": 1,
+            "level": 60,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "微风",
+          "requirements": {
+            "elite": 2,
+            "level": 40,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "芙蓉",
+          "requirements": {
+            "elite": 1,
+            "level": 55,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "流明",
+          "requirements": {
+            "elite": 2,
+            "level": 60,
+            "skill_level": 10,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "诺威尔",
+          "requirements": {
+            "elite": 2,
+            "level": 40,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "锡兰",
+          "requirements": {
+            "elite": 2,
+            "level": 40,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "絮雨",
+          "requirements": {
+            "elite": 2,
+            "level": 40,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "清流",
+          "requirements": {
+            "elite": 1,
+            "level": 60,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "医疗3",
+      "opers": [
+        {
+          "name": "纯烬艾雅法拉",
+          "requirements": {
+            "elite": 2,
+            "level": 60,
+            "skill_level": 10,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "哈洛德",
+          "requirements": {
+            "elite": 2,
+            "level": 40,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "蜜莓",
+          "requirements": {
+            "elite": 2,
+            "level": 40,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "桑葚",
+          "requirements": {
+            "elite": 2,
+            "level": 40,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "褐果",
+          "requirements": {
+            "elite": 1,
+            "level": 60,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "Mon3tr",
+          "requirements": {
+            "elite": 2,
+            "level": 60,
+            "skill_level": 10,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "明椒",
+          "requirements": {
+            "elite": 2,
+            "level": 40,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "莎草",
+          "requirements": {
+            "elite": 2,
+            "level": 40,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "乌啾",
+          "requirements": {
+            "elite": 2,
+            "level": 40,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "凯尔希·思衡托",
+          "requirements": {
+            "elite": 2,
+            "level": 60,
+            "skill_level": 10,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "风絮",
+          "requirements": {
+            "elite": 2,
+            "level": 40,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "遥",
+          "skill": 2,
+          "skill_usage": 2,
+          "skill_times": 2,
+          "requirements": {
+            "elite": 2,
+            "level": 60,
+            "skill_level": 10,
+            "module": 2,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "安赛尔",
+          "skill": 1,
+          "requirements": {
+            "elite": 1,
+            "level": 55,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "type": "SpeedUp"
+    },
+    {
+      "name": "桃金娘",
+      "type": "Deploy",
+      "location": [
+        6,
+        4
+      ],
+      "direction": "Left"
+    },
+    {
+      "name": "塔露拉",
+      "type": "Deploy",
+      "location": [
+        5,
+        4
+      ],
+      "direction": "Left"
+    },
+    {
+      "name": "圣聆初雪",
+      "type": "Deploy",
+      "location": [
+        5,
+        5
+      ],
+      "direction": "Up"
+    },
+    {
+      "name": "医疗1",
+      "type": "Deploy",
+      "location": [
+        6,
+        5
+      ],
+      "direction": "Left"
+    },
+    {
+      "name": "自爆榴弹",
+      "type": "Deploy",
+      "location": [
+        8,
+        5
+      ],
+      "direction": "None"
+    },
+    {
+      "name": "医疗2",
+      "type": "Deploy",
+      "location": [
+        7,
+        5
+      ],
+      "direction": "Left"
+    },
+    {
+      "name": "自爆榴弹",
+      "type": "Deploy",
+      "location": [
+        3,
+        6
+      ],
+      "direction": "None"
+    },
+    {
+      "name": "医疗3",
+      "type": "Deploy",
+      "location": [
+        7,
+        6
+      ],
+      "direction": "Left"
+    },
+    {
+      "name": "塔露拉",
+      "type": "Retreat"
+    },
+    {
+      "name": "自爆榴弹",
+      "type": "Deploy",
+      "location": [
+        9,
+        1
+      ],
+      "direction": "None"
+    },
+    {
+      "name": "自爆榴弹",
+      "type": "Deploy",
+      "location": [
+        3,
+        2
+      ],
+      "direction": "None"
+    },
+    {
+      "name": "塔露拉",
+      "type": "Deploy",
+      "location": [
+        10,
+        2
+      ],
+      "direction": "Up",
+      "pre_delay": 20000
+    },
+    {
+      "type": "SkillDaemon"
+    }
+  ]
+}

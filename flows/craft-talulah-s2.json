@@ -1,0 +1,15 @@
+{
+  "name": "craft-talulah-s2-vol3",
+  "description": "工坊合成技巧概要卷3 x28（3302x3 -> 3303x1，需要加工站与3302库存84）",
+  "steps": [
+    {"action": "tap", "x": 1520, "y": 875, "match_mode": "outline", "anchor_tolerance": 0.03, "after_sleep_ms": 5000, "reason": "主页进基建"},
+    {"action": "tap", "x": 1875, "y": 460, "match_mode": "outline", "after_sleep_ms": 3500, "reason": "点加工站"},
+    {"action": "tap", "x": 600, "y": 900, "match_mode": "outline", "after_sleep_ms": 3500, "reason": "打开配方列表"},
+    {"action": "tap", "x": 170, "y": 490, "match_mode": "outline", "after_sleep_ms": 2500, "reason": "技巧概要分类"},
+    {"action": "tap", "x": 1400, "y": 260, "match_mode": "outline", "after_sleep_ms": 2500, "reason": "点卷3卡片弹详情"},
+    {"action": "tap", "x": 1195, "y": 628, "match_mode": "outline", "after_sleep_ms": 3000, "reason": "跳转卷3加工面板"},
+    {"action": "tap", "x": 1610, "y": 432, "match_mode": "outline", "after_sleep_ms": 1500, "reason": "加工份数点最多（28份）"},
+    {"action": "tap", "x": 1650, "y": 960, "match_mode": "outline", "after_sleep_ms": 5000, "reason": "开始加工"},
+    {"action": "tap", "x": 958, "y": 960, "match_mode": "outline", "after_sleep_ms": 2000, "reason": "关闭获得物资弹窗"}
+  ]
+}

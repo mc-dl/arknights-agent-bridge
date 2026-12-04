@@ -1,0 +1,92 @@
+{
+ "version": 3,
+ "minimum_required": "v6.0.0",
+ "doc": {
+  "title": "雪山降临1101 - OS-S-2 - 堆雪人",
+  "details": "如果有帮到你请点一下左下方的视频链接给我点点关注非常感谢，作业有问题可以进作业频道找我，也可以蹲作业点击链接加入 https://pd.qq.com/s/eiod0v17k?b=5\n【【雪山降临1101·复刻】OS-S关全关卡突袭祥核摆完挂机】 https://www.bilibili.com/video/BV1YNyVzpEmc/?share_source=copy_web&vd_source=3c293651269100c758c134921748cb3f"
+ },
+ "stage_name": "act46side_s02",
+ "difficulty": 3,
+ "opers": [
+  {
+   "name": "丰川祥子",
+   "requirements": {
+    "skill_level": 10,
+    "module": 2,
+    "elite": 2,
+    "level": 60,
+    "potentiality": 1
+   },
+   "skill": 3,
+   "skill_usage": 0
+  },
+  {
+   "name": "塔露拉",
+   "requirements": {
+    "elite": 2,
+    "level": 60,
+    "skill_level": 10,
+    "potentiality": 1,
+    "module": -1
+   },
+   "skill": 3
+  },
+  {
+   "name": "冻河",
+   "requirements": {
+    "elite": 2,
+    "level": 60,
+    "skill_level": 10,
+    "potentiality": 1,
+    "module": -1
+   },
+   "skill": 2,
+   "skill_usage": 1
+  }
+ ],
+ "groups": [],
+ "actions": [
+  {
+   "type": "SpeedUp"
+  },
+  {
+   "type": "Deploy",
+   "name": "塔露拉",
+   "location": [
+    9,
+    4
+   ],
+   "direction": "Right"
+  },
+  {
+   "type": "Skill",
+   "name": "塔露拉",
+   "costs": 20
+  },
+  {
+   "type": "Deploy",
+   "name": "丰川祥子",
+   "location": [
+    3,
+    1
+   ],
+   "direction": "Down",
+   "costs": 45
+  },
+  {
+   "type": "Deploy",
+   "name": "冻河",
+   "costs": 45,
+   "location": [
+    9,
+    6
+   ],
+   "direction": "Up"
+  },
+  {
+   "type": "SkillDaemon",
+   "doc": "如果有帮到你请点一下左下方的视频链接给我点点关注非常感谢，作业有问题可以进作业频道找我，也可以蹲作业点击链接加入 https://pd.qq.com/s/eiod0v17k?b=5",
+   "doc_color": "DeepSkyBlue"
+  }
+ ]
+}

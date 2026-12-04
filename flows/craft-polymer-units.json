@@ -1,0 +1,22 @@
+{
+  "name": "craft-polymer-units",
+  "description": "合成聚能动力单元 x4（S2 M2 所需），杰出品质列表第一行左卡",
+  "steps": [
+    {"action": "tap", "x": 1110, "y": 430, "match_mode": "outline", "after_sleep_ms": 2500, "reason": "点加工站卡片"},
+    {"action": "settle", "max_wait_ms": 10000, "threshold": 0.03},
+    {"action": "tap", "x": 200, "y": 900, "match_mode": "outline", "after_sleep_ms": 2500, "reason": "点点击进行加工"},
+    {"action": "settle", "max_wait_ms": 8000, "threshold": 0.03},
+    {"action": "tap", "x": 920, "y": 660, "match_mode": "outline", "after_sleep_ms": 2000, "reason": "点中央槽开列表"},
+    {"action": "settle", "max_wait_ms": 8000, "threshold": 0.03},
+    {"action": "tap", "x": 170, "y": 372, "match_mode": "outline", "after_sleep_ms": 2000, "reason": "切精英材料分类"},
+    {"action": "settle", "max_wait_ms": 8000, "threshold": 0.03},
+    {"action": "tap", "x": 1755, "y": 60, "match_mode": "outline", "after_sleep_ms": 1500, "reason": "开品质筛选"},
+    {"action": "settle", "max_wait_ms": 6000, "threshold": 0.03},
+    {"action": "tap", "x": 1755, "y": 427, "match_mode": "outline", "after_sleep_ms": 2000, "reason": "选杰出品质"},
+    {"action": "settle", "max_wait_ms": 8000, "threshold": 0.03},
+    {"action": "tap", "x": 480, "y": 265, "match_mode": "outline", "after_sleep_ms": 2500, "reason": "点聚能动力单元卡片"},
+    {"action": "settle", "max_wait_ms": 6000, "threshold": 0.03},
+    {"action": "tap", "x": 1195, "y": 628, "match_mode": "outline", "after_sleep_ms": 2500, "reason": "跳转加工面板"},
+    {"action": "settle", "max_wait_ms": 8000, "threshold": 0.03}
+  ]
+}

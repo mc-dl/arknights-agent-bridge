@@ -1,0 +1,1266 @@
+{
+  "version": 3,
+  "stage_name": "act55side_s03",
+  "difficulty": 1,
+  "minimum_required": "v6.18.0-beta.3",
+  "doc": {
+    "title": "[TL-S-3] 雪塔双核 仅普通 挂件兼容高中低配",
+    "details": "⭕需要先做完报纸小游戏使\"自爆榴弹\"初始费用降为10费 否则无法使用\n⭕好轴就像美酒 越晚越香醇 此轴比三核都稳定 使用现成攻略(BV1LLsr66Ekp) 原攻略UP：冰海孤魂\n⭕本关全程有黑蛇特效影响待部署区头像 和异格银灰1技能同理 会导致所有部署动作都有概率跳过 遇到只能重开\n⭕5潜以上塔露拉自身伤害足够单杀黑蛇 不需要史都华德和补伤害的 如果这两个没练但有5潜以上塔露拉可直接精0进队启动\n=========================================\n单核/少核作业中的核默认均为精2后期巅峰(90级专3满级模组)💦\n干员组最低需求已经设置到精1后期 请勿勾选\"忽略干员属性要求\"💦\n默认开启截图增强 截图延迟上百ms的/模拟器卡顿的慎用💦\n活动期间作业会持续调整 越往后越稳定(代练自用，每期有百余号顺路测试作业稳定性)💦\nb站和作业网同名 求关注喵💦\n每关的自动战斗视频都会同步上传B站 在主页直接搜关卡名即可 \nhttps://space.bilibili.com/455752630?spm_id_from=333.788.upinfo.head.click\n本关挂件全低星已测试通过💦"
+  },
+  "opers": [
+    {
+      "name": "圣聆初雪",
+      "skill": 2,
+      "requirements": {
+        "elite": 2,
+        "level": 90,
+        "skill_level": 10,
+        "module": 2,
+        "potentiality": 1
+      }
+    },
+    {
+      "name": "塔露拉",
+      "skill": 3,
+      "skill_usage": 1,
+      "skill_times": 2,
+      "requirements": {
+        "elite": 2,
+        "level": 90,
+        "skill_level": 10,
+        "module": -1,
+        "potentiality": 1
+      }
+    },
+    {
+      "name": "史都华德",
+      "skill": 1,
+      "requirements": {
+        "elite": 1,
+        "level": 55,
+        "skill_level": 7,
+        "module": -1,
+        "potentiality": 1
+      }
+    },
+    {
+      "name": "杜林",
+      "requirements": {
+        "elite": 0,
+        "level": 1,
+        "skill_level": 1,
+        "module": -1,
+        "potentiality": 1
+      }
+    },
+    {
+      "name": "Lancet-2",
+      "requirements": {
+        "elite": 0,
+        "level": 30,
+        "skill_level": 1,
+        "module": -1,
+        "potentiality": 1
+      }
+    },
+    {
+      "name": "砾",
+      "skill": 2,
+      "requirements": {
+        "elite": 1,
+        "level": 60,
+        "skill_level": 7,
+        "module": -1,
+        "potentiality": 1
+      }
+    }
+  ],
+  "groups": [
+    {
+      "name": "速狙",
+      "opers": [
+        {
+          "name": "新约能天使",
+          "skill": 3,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 2,
+            "level": 1,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "能天使",
+          "skill": 3,
+          "skill_usage": 0,
+          "requirements": {
+            "elite": 2,
+            "level": 1,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "娜仁图亚",
+          "skill": 2,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 2,
+            "level": 1,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "灰烬",
+          "skill": 1,
+          "skill_usage": 0,
+          "requirements": {
+            "elite": 2,
+            "level": 1,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "空弦",
+          "skill": 3,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 2,
+            "level": 1,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "艾拉",
+          "skill": 3,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 2,
+            "level": 1,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "寒芒克洛丝",
+          "skill": 2,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 1,
+            "level": 70,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "蓝毒",
+          "skill": 1,
+          "skill_usage": 0,
+          "requirements": {
+            "elite": 1,
+            "level": 70,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "白金",
+          "skill": 2,
+          "skill_usage": 0,
+          "requirements": {
+            "elite": 1,
+            "level": 70,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "隐现",
+          "skill": 2,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 1,
+            "level": 70,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "灰喉",
+          "skill": 1,
+          "skill_usage": 0,
+          "requirements": {
+            "elite": 1,
+            "level": 70,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "水灯心",
+          "skill": 1,
+          "requirements": {
+            "elite": 1,
+            "level": 70,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "跃跃",
+          "skill": 1,
+          "requirements": {
+            "elite": 1,
+            "level": 60,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "梅",
+          "skill": 1,
+          "skill_usage": 0,
+          "requirements": {
+            "elite": 1,
+            "level": 60,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "流星",
+          "skill": 1,
+          "requirements": {
+            "elite": 1,
+            "level": 60,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "杰西卡",
+          "skill": 1,
+          "requirements": {
+            "elite": 2,
+            "level": 1,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "克洛丝",
+          "skill": 1,
+          "skill_usage": 0,
+          "requirements": {
+            "elite": 1,
+            "level": 55,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "辅助-常态",
+      "opers": [
+        {
+          "name": "酒神",
+          "skill": 1,
+          "skill_usage": 0,
+          "requirements": {
+            "elite": 1,
+            "level": 80,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "铃兰",
+          "skill": 2,
+          "skill_usage": 0,
+          "requirements": {
+            "elite": 1,
+            "level": 80,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "灵知",
+          "skill": 1,
+          "skill_usage": 0,
+          "requirements": {
+            "elite": 1,
+            "level": 80,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "溯光星源",
+          "skill": 2,
+          "skill_usage": 0,
+          "requirements": {
+            "elite": 1,
+            "level": 80,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "塑心",
+          "skill": 1,
+          "skill_usage": 0,
+          "requirements": {
+            "elite": 1,
+            "level": 80,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "安洁莉娜",
+          "skill": 1,
+          "skill_usage": 0,
+          "requirements": {
+            "elite": 1,
+            "level": 80,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "小满",
+          "skill": 1,
+          "skill_usage": 0,
+          "requirements": {
+            "elite": 1,
+            "level": 70,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "但书",
+          "skill": 1,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 1,
+            "level": 70,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "梅",
+          "skill": 1,
+          "skill_usage": 0,
+          "requirements": {
+            "elite": 1,
+            "level": 60,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "地灵",
+          "skill": 2,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 1,
+            "level": 60,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "梓兰",
+          "skill": 1,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 1,
+            "level": 55,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "单奶",
+      "opers": [
+        {
+          "name": "遥",
+          "skill": 2,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 2,
+            "level": 1,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "Mon3tr",
+          "skill": 1,
+          "requirements": {
+            "elite": 1,
+            "level": 80,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "纯烬艾雅法拉",
+          "skill": 1,
+          "skill_usage": 0,
+          "requirements": {
+            "elite": 1,
+            "level": 80,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "闪灵",
+          "skill": 2,
+          "skill_usage": 0,
+          "requirements": {
+            "elite": 1,
+            "level": 80,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "流明",
+          "skill": 3,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 2,
+            "level": 1,
+            "skill_level": 7,
+            "module": 2,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "华法琳",
+          "skill": 1,
+          "skill_usage": 0,
+          "requirements": {
+            "elite": 1,
+            "level": 70,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "录武官",
+          "skill": 1,
+          "skill_usage": 0,
+          "requirements": {
+            "elite": 1,
+            "level": 70,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "赫默",
+          "skill": 1,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 1,
+            "level": 70,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "亚叶",
+          "skill": 1,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 1,
+            "level": 70,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "夏栎",
+          "skill": 1,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 1,
+            "level": 70,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "絮雨",
+          "skill": 2,
+          "requirements": {
+            "elite": 1,
+            "level": 70,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "嘉维尔",
+          "skill": 1,
+          "skill_usage": 0,
+          "requirements": {
+            "elite": 1,
+            "level": 60,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "苏苏洛",
+          "skill": 1,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 1,
+            "level": 60,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "清流",
+          "skill": 2,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 1,
+            "level": 60,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "末药",
+          "skill": 1,
+          "requirements": {
+            "elite": 1,
+            "level": 60,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "安赛尔",
+          "skill": 1,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 1,
+            "level": 55,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "芙蓉",
+          "skill": 1,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 1,
+            "level": 55,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "地刺",
+      "opers": [
+        {
+          "name": "结城理",
+          "skill": 3,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 2,
+            "level": 1,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "阿斯卡纶",
+          "skill": 1,
+          "skill_usage": 0,
+          "requirements": {
+            "elite": 1,
+            "level": 80,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "水月",
+          "skill": 1,
+          "skill_usage": 0,
+          "requirements": {
+            "elite": 2,
+            "level": 1,
+            "skill_level": 7,
+            "module": 1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "八幡海铃",
+          "skill": 2,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 1,
+            "level": 70,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "狮蝎",
+          "skill": 1,
+          "skill_usage": 0,
+          "requirements": {
+            "elite": 2,
+            "level": 1,
+            "skill_level": 10,
+            "module": 1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "伊桑",
+          "skill": 1,
+          "skill_usage": 0,
+          "requirements": {
+            "elite": 1,
+            "level": 55,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "补伤害",
+      "opers": [
+        {
+          "name": "维什戴尔",
+          "skill": 3,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 2,
+            "level": 60,
+            "skill_level": 7,
+            "module": 1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "逻各斯",
+          "skill": 3,
+          "skill_usage": 0,
+          "requirements": {
+            "elite": 2,
+            "level": 60,
+            "skill_level": 7,
+            "module": 4,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "真言",
+          "skill": 3,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 2,
+            "level": 1,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "莱伊",
+          "skill": 3,
+          "requirements": {
+            "elite": 2,
+            "level": 1,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "望",
+          "skill": 3,
+          "requirements": {
+            "elite": 2,
+            "level": 1,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "死芒",
+          "skill": 3,
+          "requirements": {
+            "elite": 2,
+            "level": 1,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "烛煌",
+          "skill": 3,
+          "requirements": {
+            "elite": 2,
+            "level": 1,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "荒芜拉普兰德",
+          "skill": 2,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 1,
+            "level": 80,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "艾雅法拉",
+          "skill": 2,
+          "skill_usage": 0,
+          "requirements": {
+            "elite": 1,
+            "level": 80,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "澄闪",
+          "skill": 1,
+          "skill_usage": 0,
+          "requirements": {
+            "elite": 1,
+            "level": 80,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "焰影苇草",
+          "skill": 3,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 2,
+            "level": 1,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "缇缇",
+          "skill": 3,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 2,
+            "level": 1,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "黑键",
+          "skill": 3,
+          "requirements": {
+            "elite": 2,
+            "level": 1,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "妮芙",
+          "skill": 1,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 1,
+            "level": 80,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "刻俄柏",
+          "skill": 2,
+          "requirements": {
+            "elite": 2,
+            "level": 1,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "蕾缪安",
+          "skill": 2,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 2,
+            "level": 1,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "莫斯提马",
+          "skill": 3,
+          "requirements": {
+            "elite": 2,
+            "level": 60,
+            "skill_level": 10,
+            "module": -1,
+            "potentiality": 1
+          }
+        },
+        {
+          "name": "夜烟",
+          "skill": 2,
+          "skill_usage": 1,
+          "requirements": {
+            "elite": 1,
+            "level": 60,
+            "skill_level": 7,
+            "module": -1,
+            "potentiality": 1
+          }
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "name": "补伤害",
+      "type": "SkillUsage",
+      "skill_usage": 0
+    },
+    {
+      "costs": 23,
+      "name": "塔露拉",
+      "type": "Deploy",
+      "location": [
+        4,
+        3
+      ],
+      "direction": "Right",
+      "post_delay": 35
+    },
+    {
+      "cost_changes": 16,
+      "name": "塔露拉",
+      "type": "BulletTime"
+    },
+    {
+      "doc": "如果史都华德不是满潜 此步骤会卡若干秒",
+      "name": "史都华德",
+      "type": "Deploy",
+      "location": [
+        9,
+        4
+      ],
+      "direction": "Right",
+      "post_delay": 35
+    },
+    {
+      "cost_changes": 24,
+      "name": "塔露拉",
+      "type": "BulletTime"
+    },
+    {
+      "name": "圣聆初雪",
+      "type": "Deploy",
+      "location": [
+        3,
+        2
+      ],
+      "post_delay": 35
+    },
+    {
+      "cost_changes": 14,
+      "name": "史都华德",
+      "type": "BulletTime"
+    },
+    {
+      "name": "史都华德",
+      "type": "Retreat",
+      "post_delay": 35
+    },
+    {
+      "cost_changes": 21,
+      "name": "塔露拉",
+      "type": "BulletTime"
+    },
+    {
+      "name": "自爆榴弹",
+      "type": "Deploy",
+      "location": [
+        7,
+        3
+      ],
+      "direction": "None",
+      "post_delay": 35
+    },
+    {
+      "cost_changes": 5,
+      "name": "塔露拉",
+      "type": "BulletTime"
+    },
+    {
+      "name": "单奶",
+      "type": "Deploy",
+      "location": [
+        5,
+        3
+      ],
+      "direction": "Left",
+      "post_delay": 35
+    },
+    {
+      "cost_changes": 26,
+      "name": "塔露拉",
+      "type": "Skill",
+      "post_delay": 35
+    },
+    {
+      "cost_changes": 1,
+      "name": "塔露拉",
+      "type": "BulletTime"
+    },
+    {
+      "name": "杜林",
+      "type": "Deploy",
+      "location": [
+        4,
+        6
+      ],
+      "direction": "Up",
+      "post_delay": 35
+    },
+    {
+      "cost_changes": 1,
+      "name": "塔露拉",
+      "type": "BulletTime"
+    },
+    {
+      "name": "辅助-常态",
+      "type": "Deploy",
+      "location": [
+        3,
+        6
+      ],
+      "direction": "Up",
+      "post_delay": 35
+    },
+    {
+      "cost_changes": 1,
+      "name": "单奶",
+      "type": "BulletTime"
+    },
+    {
+      "name": "单奶",
+      "type": "Retreat",
+      "post_delay": 35
+    },
+    {
+      "cost_changes": 1,
+      "name": "塔露拉",
+      "type": "BulletTime"
+    },
+    {
+      "name": "速狙",
+      "type": "Deploy",
+      "location": [
+        2,
+        6
+      ],
+      "direction": "Up",
+      "post_delay": 35
+    },
+    {
+      "cost_changes": 59,
+      "type": "Click",
+      "rect": [
+        1204,
+        44,
+        1,
+        1
+      ],
+      "post_delay": 325
+    },
+    {
+      "name": "补伤害",
+      "type": "Deploy",
+      "location": [
+        6,
+        4
+      ],
+      "direction": "Right",
+      "post_delay": 325
+    },
+    {
+      "name": "史都华德",
+      "type": "Deploy",
+      "location": [
+        6,
+        2
+      ],
+      "direction": "Right",
+      "post_delay": 325
+    },
+    {
+      "name": "Lancet-2",
+      "type": "Deploy",
+      "location": [
+        6,
+        6
+      ],
+      "direction": "Up",
+      "post_delay": 325
+    },
+    {
+      "name": "砾",
+      "type": "Deploy",
+      "location": [
+        7,
+        5
+      ],
+      "direction": "Right",
+      "post_delay": 325
+    },
+    {
+      "type": "Click",
+      "rect": [
+        1204,
+        44,
+        1,
+        1
+      ],
+      "post_delay": 35
+    },
+    {
+      "cost_changes": 16,
+      "name": "补伤害",
+      "type": "SkillUsage",
+      "skill_usage": 1,
+      "post_delay": 35
+    },
+    {
+      "cost_changes": 2,
+      "name": "塔露拉",
+      "type": "Retreat",
+      "post_delay": 35
+    },
+    {
+      "cost_changes": 1,
+      "name": "圣聆初雪",
+      "type": "BulletTime"
+    },
+    {
+      "name": "单奶",
+      "type": "Deploy",
+      "location": [
+        5,
+        3
+      ],
+      "direction": "Left",
+      "post_delay": 35
+    },
+    {
+      "cost_changes": 15,
+      "name": "圣聆初雪",
+      "type": "BulletTime"
+    },
+    {
+      "name": "杜林",
+      "type": "Deploy",
+      "location": [
+        4,
+        6
+      ],
+      "direction": "Up",
+      "post_delay": 35
+    },
+    {
+      "cost_changes": 2,
+      "name": "圣聆初雪",
+      "type": "BulletTime"
+    },
+    {
+      "name": "地刺",
+      "type": "Deploy",
+      "location": [
+        4,
+        3
+      ],
+      "direction": "Left",
+      "post_delay": 35
+    },
+    {
+      "cost_changes": 5,
+      "name": "圣聆初雪",
+      "type": "BulletTime"
+    },
+    {
+      "name": "砾",
+      "type": "Deploy",
+      "location": [
+        4,
+        2
+      ],
+      "direction": "Up",
+      "post_delay": 35
+    },
+    {
+      "cost_changes": 22,
+      "name": "圣聆初雪",
+      "type": "BulletTime"
+    },
+    {
+      "name": "自爆榴弹",
+      "type": "Deploy",
+      "location": [
+        4,
+        4
+      ],
+      "direction": "None",
+      "post_delay": 35
+    },
+    {
+      "cost_changes": 21,
+      "name": "圣聆初雪",
+      "type": "BulletTime"
+    },
+    {
+      "name": "自爆榴弹",
+      "type": "Deploy",
+      "location": [
+        4,
+        4
+      ],
+      "direction": "None"
+    },
+    {
+      "name": "塔露拉",
+      "type": "Deploy",
+      "location": [
+        11,
+        3
+      ],
+      "direction": "Right",
+      "post_delay": 325
+    },
+    {
+      "name": "塔露拉",
+      "type": "Deploy",
+      "location": [
+        11,
+        3
+      ],
+      "direction": "Right",
+      "post_delay": 325
+    },
+    {
+      "name": "塔露拉",
+      "type": "Deploy",
+      "location": [
+        11,
+        3
+      ],
+      "direction": "Right"
+    },
+    {
+      "type": "SkillDaemon"
+    }
+  ],
+  "formation": true,
+  "ignore_requirements": true,
+  "add_trust": true
+}

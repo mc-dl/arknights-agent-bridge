@@ -1,0 +1,103 @@
+{
+  "name": "craft-vol3-loaded-12",
+  "description": "面板已载入卷3时直接合成12批",
+  "steps": [
+    {
+      "action": "expect-template",
+      "template": "panel_vol3",
+      "threshold": 0.85,
+      "reason": "确认面板已载入卷3"
+    },
+    {
+      "action": "tap-template",
+      "template": "plus_btn",
+      "threshold": 0.85,
+      "after_sleep_ms": 220,
+      "reason": "份数+1"
+    },
+    {
+      "action": "tap-template",
+      "template": "plus_btn",
+      "threshold": 0.85,
+      "after_sleep_ms": 220,
+      "reason": "份数+1"
+    },
+    {
+      "action": "tap-template",
+      "template": "plus_btn",
+      "threshold": 0.85,
+      "after_sleep_ms": 220,
+      "reason": "份数+1"
+    },
+    {
+      "action": "tap-template",
+      "template": "plus_btn",
+      "threshold": 0.85,
+      "after_sleep_ms": 220,
+      "reason": "份数+1"
+    },
+    {
+      "action": "tap-template",
+      "template": "plus_btn",
+      "threshold": 0.85,
+      "after_sleep_ms": 220,
+      "reason": "份数+1"
+    },
+    {
+      "action": "tap-template",
+      "template": "plus_btn",
+      "threshold": 0.85,
+      "after_sleep_ms": 220,
+      "reason": "份数+1"
+    },
+    {
+      "action": "tap-template",
+      "template": "plus_btn",
+      "threshold": 0.85,
+      "after_sleep_ms": 220,
+      "reason": "份数+1"
+    },
+    {
+      "action": "tap-template",
+      "template": "plus_btn",
+      "threshold": 0.85,
+      "after_sleep_ms": 220,
+      "reason": "份数+1"
+    },
+    {
+      "action": "tap-template",
+      "template": "plus_btn",
+      "threshold": 0.85,
+      "after_sleep_ms": 220,
+      "reason": "份数+1"
+    },
+    {
+      "action": "tap-template",
+      "template": "plus_btn",
+      "threshold": 0.85,
+      "after_sleep_ms": 220,
+      "reason": "份数+1"
+    },
+    {
+      "action": "tap-template",
+      "template": "plus_btn",
+      "threshold": 0.85,
+      "after_sleep_ms": 220,
+      "reason": "份数+1"
+    },
+    {
+      "action": "tap-template",
+      "template": "start_btn",
+      "threshold": 0.72,
+      "after_sleep_ms": 4200,
+      "reason": "开始加工12份"
+    },
+    {
+      "action": "tap-template",
+      "template": "popup_ok",
+      "threshold": 0.72,
+      "after_sleep_ms": 1200,
+      "reason": "关闭获得物资"
+    }
+  ]
+}

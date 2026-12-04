@@ -1,0 +1,81 @@
+{
+  "name": "craft-template-3x1",
+  "description": "模板驱动合成：1 个干员 × 3 批（技巧概要·卷3）。全程模板定位，不经视觉模型；匹配失败即暂停。前置：人在基建总览、加工站内有干员进驻。",
+  "steps": [
+    {
+      "action": "wait",
+      "ms": 4000
+    },
+    {
+      "action": "tap-template",
+      "template": "label_workshop",
+      "threshold": 0.9,
+      "dy": 45,
+      "after_sleep_ms": 3500,
+      "reason": "按「加工站」标签定位并进入加工站"
+    },
+    {
+      "action": "tap-template",
+      "template": "room_craft",
+      "threshold": 0.8,
+      "after_sleep_ms": 1800,
+      "reason": "房间点「点击进行加工」"
+    },
+    {
+      "action": "tap-template",
+      "template": "panel_slot",
+      "threshold": 0.75,
+      "after_sleep_ms": 1600,
+      "reason": "点中央配方槽开列表"
+    },
+    {
+      "action": "tap-template",
+      "template": "cat_skill",
+      "threshold": 0.8,
+      "after_sleep_ms": 1600,
+      "reason": "切技巧概要分类"
+    },
+    {
+      "action": "tap-template",
+      "template": "card_vol3",
+      "threshold": 0.75,
+      "after_sleep_ms": 1800,
+      "reason": "点卷3配方卡"
+    },
+    {
+      "action": "tap-template",
+      "template": "goto_btn",
+      "threshold": 0.8,
+      "after_sleep_ms": 1800,
+      "reason": "详情弹窗跳转加工面板"
+    },
+    {
+      "action": "tap-template",
+      "template": "plus_btn",
+      "threshold": 0.85,
+      "after_sleep_ms": 220,
+      "reason": "份数+1"
+    },
+    {
+      "action": "tap-template",
+      "template": "plus_btn",
+      "threshold": 0.85,
+      "after_sleep_ms": 220,
+      "reason": "份数+1"
+    },
+    {
+      "action": "tap-template",
+      "template": "start_btn",
+      "threshold": 0.8,
+      "after_sleep_ms": 4200,
+      "reason": "开始加工3份"
+    },
+    {
+      "action": "tap-template",
+      "template": "popup_ok",
+      "threshold": 0.8,
+      "after_sleep_ms": 1200,
+      "reason": "关闭获得物资弹窗"
+    }
+  ]
+}

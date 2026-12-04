@@ -1,0 +1,87 @@
+{
+  "name": "craft-技巧概要·卷3-1",
+  "description": "加工站合成 技巧概要·卷3×1。前置：需先进入加工站房间（主页→环形导航「基建」→总览→加工站卡片）；布局漂移时首步会 fail-closed 暂停。",
+  "steps": [
+    {
+      "action": "tap",
+      "x": 200,
+      "y": 900,
+      "match_mode": "outline",
+      "after_sleep_ms": 2000,
+      "reason": "加工站房间点「点击进行加工」"
+    },
+    {
+      "action": "settle",
+      "max_wait_ms": 8000,
+      "threshold": 0.03
+    },
+    {
+      "action": "tap",
+      "x": 920,
+      "y": 660,
+      "match_mode": "outline",
+      "after_sleep_ms": 1800,
+      "reason": "点中央配方槽打开配方列表"
+    },
+    {
+      "action": "settle",
+      "max_wait_ms": 8000,
+      "threshold": 0.03
+    },
+    {
+      "action": "tap",
+      "x": 170,
+      "y": 490,
+      "match_mode": "outline",
+      "after_sleep_ms": 1800,
+      "reason": "切技巧概要分类"
+    },
+    {
+      "action": "settle",
+      "max_wait_ms": 8000,
+      "threshold": 0.03
+    },
+    {
+      "action": "tap",
+      "x": 1210,
+      "y": 280,
+      "match_mode": "outline",
+      "after_sleep_ms": 2000,
+      "reason": "点「技巧概要·卷3」配方卡(需按产物图标人工确认过位置)"
+    },
+    {
+      "action": "settle",
+      "max_wait_ms": 6000,
+      "threshold": 0.03
+    },
+    {
+      "action": "tap",
+      "x": 1195,
+      "y": 628,
+      "match_mode": "outline",
+      "after_sleep_ms": 2000,
+      "reason": "详情弹窗点跳转到加工面板"
+    },
+    {
+      "action": "settle",
+      "max_wait_ms": 8000,
+      "threshold": 0.03
+    },
+    {
+      "action": "tap",
+      "x": 1720,
+      "y": 900,
+      "match_mode": "outline",
+      "after_sleep_ms": 4500,
+      "reason": "开始加工 技巧概要·卷3×1"
+    },
+    {
+      "action": "tap",
+      "x": 960,
+      "y": 960,
+      "match_mode": "outline",
+      "after_sleep_ms": 1500,
+      "reason": "关闭获得物资弹窗"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "craft-more-cyclo",
+  "description": "补合成环烃预制体（训练室 M1 需 4 个，现有 3）——杰出品质筛选路径",
+  "steps": [
+    {"action": "tap", "x": 75, "y": 62, "match_mode": "outline", "after_sleep_ms": 2500, "reason": "训练室返回基建总览"},
+    {"action": "settle", "max_wait_ms": 8000, "threshold": 0.05},
+    {"action": "tap", "x": 1875, "y": 460, "match_mode": "outline", "after_sleep_ms": 2500, "reason": "基建总览点加工站"},
+    {"action": "settle", "max_wait_ms": 10000, "threshold": 0.05},
+    {"action": "tap", "x": 920, "y": 660, "match_mode": "outline", "after_sleep_ms": 2000, "reason": "点配方槽打开列表"},
+    {"action": "settle", "max_wait_ms": 8000, "threshold": 0.05},
+    {"action": "tap", "x": 170, "y": 372, "match_mode": "outline", "after_sleep_ms": 2000, "reason": "切精英材料分类"},
+    {"action": "settle", "max_wait_ms": 8000, "threshold": 0.05},
+    {"action": "tap", "x": 1755, "y": 60, "match_mode": "outline", "after_sleep_ms": 1500, "reason": "打开品质筛选下拉"},
+    {"action": "settle", "max_wait_ms": 6000, "threshold": 0.05},
+    {"action": "tap", "x": 1755, "y": 427, "match_mode": "outline", "after_sleep_ms": 2000, "reason": "选杰出品质(紫)"},
+    {"action": "settle", "max_wait_ms": 8000, "threshold": 0.05},
+    {"action": "tap", "x": 1400, "y": 555, "match_mode": "outline", "after_sleep_ms": 2500, "reason": "点环烃预制体配方卡"},
+    {"action": "settle", "max_wait_ms": 6000, "threshold": 0.05},
+    {"action": "tap", "x": 1195, "y": 628, "match_mode": "outline", "after_sleep_ms": 2500, "reason": "详情跳转到加工面板"},
+    {"action": "settle", "max_wait_ms": 8000, "threshold": 0.05},
+    {"action": "tap", "x": 1800, "y": 431, "match_mode": "outline", "after_sleep_ms": 1500, "reason": "份数最多"},
+    {"action": "tap", "x": 1650, "y": 960, "match_mode": "outline", "after_sleep_ms": 4000, "reason": "开始加工环烃预制体(最多份)"},
+    {"action": "settle", "max_wait_ms": 8000, "threshold": 0.05},
+    {"action": "tap", "x": 958, "y": 960, "match_mode": "outline", "after_sleep_ms": 2000, "reason": "关闭获得物资弹窗"}
+  ]
+}

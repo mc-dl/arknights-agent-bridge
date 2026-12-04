@@ -1,0 +1,16 @@
+{
+  "name": "craft-talulah-s2-gold",
+  "description": "工坊合成重相位对映体 x6（卓越品质金卡，成本=手性屈光体x2+环烃预制体x1+固化纤维板x1/个）",
+  "steps": [
+    {"action": "tap", "x": 1875, "y": 460, "match_mode": "outline", "after_sleep_ms": 4000, "reason": "基建点加工站"},
+    {"action": "tap", "x": 1755, "y": 1018, "match_mode": "outline", "after_sleep_ms": 2500, "reason": "若弹干员选择则确认空爆；否则空点无副作用"},
+    {"action": "tap", "x": 920, "y": 660, "match_mode": "outline", "after_sleep_ms": 3000, "reason": "开配方列表"},
+    {"action": "tap", "x": 1755, "y": 427, "match_mode": "outline", "after_sleep_ms": 2500, "reason": "品质筛选切卓越(金)"},
+    {"action": "tap", "x": 480, "y": 260, "match_mode": "outline", "after_sleep_ms": 2500, "reason": "选重相位对映体金卡"},
+    {"action": "tap", "x": 1195, "y": 628, "match_mode": "outline", "after_sleep_ms": 3000, "reason": "跳转加工面板"},
+    {"action": "tap", "x": 1610, "y": 432, "match_mode": "outline", "after_sleep_ms": 1200, "reason": "份数最多(6)"},
+    {"action": "tap", "x": 1650, "y": 960, "match_mode": "outline", "after_sleep_ms": 5000, "reason": "开始加工重相位对映体x6"},
+    {"action": "tap", "x": 958, "y": 960, "match_mode": "outline", "after_sleep_ms": 1800, "reason": "关闭获得物资弹窗"},
+    {"action": "tap", "x": 75, "y": 62, "match_mode": "outline", "after_sleep_ms": 3000, "reason": "返回配方列表"}
+  ]
+}

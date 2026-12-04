@@ -1,0 +1,33 @@
+{
+  "name": "craft-talulah-s2-elite",
+  "description": "工坊依序合成：手性屈光体x15、环烃预制体x3、固化纤维板x5、转质盐聚块x9（S2 材料链，杰出品质筛选下）",
+  "steps": [
+    {"action": "tap", "x": 480, "y": 555, "match_mode": "outline", "after_sleep_ms": 2500, "reason": "选手性屈光体配方卡"},
+    {"action": "tap", "x": 1195, "y": 628, "match_mode": "outline", "after_sleep_ms": 3000, "reason": "详情跳转到加工面板"},
+    {"action": "tap", "x": 1610, "y": 432, "match_mode": "outline", "after_sleep_ms": 1200, "reason": "份数最多(15)"},
+    {"action": "tap", "x": 1650, "y": 960, "match_mode": "outline", "after_sleep_ms": 5000, "reason": "开始加工手性屈光体x15"},
+    {"action": "tap", "x": 958, "y": 960, "match_mode": "outline", "after_sleep_ms": 1800, "reason": "关闭获得物资弹窗"},
+    {"action": "tap", "x": 75, "y": 62, "match_mode": "outline", "after_sleep_ms": 3000, "reason": "返回配方列表"},
+
+    {"action": "tap", "x": 1400, "y": 555, "match_mode": "outline", "after_sleep_ms": 2500, "reason": "选环烃预制体配方卡"},
+    {"action": "tap", "x": 1195, "y": 628, "match_mode": "outline", "after_sleep_ms": 3000, "reason": "详情跳转到加工面板"},
+    {"action": "tap", "x": 1610, "y": 432, "match_mode": "outline", "after_sleep_ms": 1200, "reason": "份数最多(3)"},
+    {"action": "tap", "x": 1650, "y": 960, "match_mode": "outline", "after_sleep_ms": 5000, "reason": "开始加工环烃预制体x3"},
+    {"action": "tap", "x": 958, "y": 960, "match_mode": "outline", "after_sleep_ms": 1800, "reason": "关闭获得物资弹窗"},
+    {"action": "tap", "x": 75, "y": 62, "match_mode": "outline", "after_sleep_ms": 3000, "reason": "返回配方列表"},
+
+    {"action": "tap", "x": 480, "y": 810, "match_mode": "outline", "after_sleep_ms": 2500, "reason": "选固化纤维板配方卡"},
+    {"action": "tap", "x": 1195, "y": 628, "match_mode": "outline", "after_sleep_ms": 3000, "reason": "详情跳转到加工面板"},
+    {"action": "tap", "x": 1610, "y": 432, "match_mode": "outline", "after_sleep_ms": 1200, "reason": "份数最多(5)"},
+    {"action": "tap", "x": 1650, "y": 960, "match_mode": "outline", "after_sleep_ms": 5000, "reason": "开始加工固化纤维板x5"},
+    {"action": "tap", "x": 958, "y": 960, "match_mode": "outline", "after_sleep_ms": 1800, "reason": "关闭获得物资弹窗"},
+    {"action": "tap", "x": 75, "y": 62, "match_mode": "outline", "after_sleep_ms": 3000, "reason": "返回配方列表"},
+
+    {"action": "tap", "x": 1400, "y": 810, "match_mode": "outline", "after_sleep_ms": 2500, "reason": "选转质盐聚块配方卡"},
+    {"action": "tap", "x": 1195, "y": 628, "match_mode": "outline", "after_sleep_ms": 3000, "reason": "详情跳转到加工面板"},
+    {"action": "tap", "x": 1610, "y": 432, "match_mode": "outline", "after_sleep_ms": 1200, "reason": "份数最多(9)"},
+    {"action": "tap", "x": 1650, "y": 960, "match_mode": "outline", "after_sleep_ms": 5000, "reason": "开始加工转质盐聚块x9"},
+    {"action": "tap", "x": 958, "y": 960, "match_mode": "outline", "after_sleep_ms": 1800, "reason": "关闭获得物资弹窗"},
+    {"action": "tap", "x": 75, "y": 62, "match_mode": "outline", "after_sleep_ms": 3000, "reason": "返回配方列表"}
+  ]
+}

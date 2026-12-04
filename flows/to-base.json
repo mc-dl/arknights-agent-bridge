@@ -1,0 +1,10 @@
+{
+  "name": "to-base-training-room",
+  "description": "活动页→主页→基建（settle 防转场）→训练室待探索",
+  "steps": [
+    {"action": "tap", "x": 325, "y": 55, "match_mode": "outline", "after_sleep_ms": 1500, "reason": "活动选关页点主页按钮"},
+    {"action": "settle", "max_wait_ms": 8000, "threshold": 0.03},
+    {"action": "tap", "x": 1490, "y": 840, "match_mode": "outline", "after_sleep_ms": 2000, "reason": "主页点基建(投票坐标1490,840)"},
+    {"action": "settle", "max_wait_ms": 12000, "threshold": 0.03}
+  ]
+}

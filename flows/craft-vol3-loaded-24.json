@@ -1,0 +1,31 @@
+{
+  "name": "craft-vol3-loaded-24",
+  "description": "面板已载入卷3时合成24批技巧概要·卷3（模板驱动，零模型调用）",
+  "steps": [
+    {"action": "expect-template", "template": "panel_vol3", "threshold": 0.85, "reason": "确认面板已载入卷3"},
+    {"action": "tap-template", "template": "plus_btn", "threshold": 0.85, "after_sleep_ms": 200, "reason": "份数+1"},
+    {"action": "tap-template", "template": "plus_btn", "threshold": 0.85, "after_sleep_ms": 200, "reason": "份数+1"},
+    {"action": "tap-template", "template": "plus_btn", "threshold": 0.85, "after_sleep_ms": 200, "reason": "份数+1"},
+    {"action": "tap-template", "template": "plus_btn", "threshold": 0.85, "after_sleep_ms": 200, "reason": "份数+1"},
+    {"action": "tap-template", "template": "plus_btn", "threshold": 0.85, "after_sleep_ms": 200, "reason": "份数+1"},
+    {"action": "tap-template", "template": "plus_btn", "threshold": 0.85, "after_sleep_ms": 200, "reason": "份数+1"},
+    {"action": "tap-template", "template": "plus_btn", "threshold": 0.85, "after_sleep_ms": 200, "reason": "份数+1"},
+    {"action": "tap-template", "template": "plus_btn", "threshold": 0.85, "after_sleep_ms": 200, "reason": "份数+1"},
+    {"action": "tap-template", "template": "plus_btn", "threshold": 0.85, "after_sleep_ms": 200, "reason": "份数+1"},
+    {"action": "tap-template", "template": "plus_btn", "threshold": 0.85, "after_sleep_ms": 200, "reason": "份数+1"},
+    {"action": "tap-template", "template": "plus_btn", "threshold": 0.85, "after_sleep_ms": 200, "reason": "份数+1"},
+    {"action": "tap-template", "template": "plus_btn", "threshold": 0.85, "after_sleep_ms": 200, "reason": "份数+1"},
+    {"action": "tap-template", "template": "plus_btn", "threshold": 0.85, "after_sleep_ms": 200, "reason": "份数+1"},
+    {"action": "tap-template", "template": "plus_btn", "threshold": 0.85, "after_sleep_ms": 200, "reason": "份数+1"},
+    {"action": "tap-template", "template": "plus_btn", "threshold": 0.85, "after_sleep_ms": 200, "reason": "份数+1"},
+    {"action": "tap-template", "template": "plus_btn", "threshold": 0.85, "after_sleep_ms": 200, "reason": "份数+1"},
+    {"action": "tap-template", "template": "plus_btn", "threshold": 0.85, "after_sleep_ms": 200, "reason": "份数+1"},
+    {"action": "tap-template", "template": "plus_btn", "threshold": 0.85, "after_sleep_ms": 200, "reason": "份数+1"},
+    {"action": "tap-template", "template": "plus_btn", "threshold": 0.85, "after_sleep_ms": 200, "reason": "份数+1"},
+    {"action": "tap-template", "template": "plus_btn", "threshold": 0.85, "after_sleep_ms": 200, "reason": "份数+1"},
+    {"action": "tap-template", "template": "plus_btn", "threshold": 0.85, "after_sleep_ms": 200, "reason": "份数+1"},
+    {"action": "tap-template", "template": "plus_btn", "threshold": 0.85, "after_sleep_ms": 200, "reason": "份数+1"},
+    {"action": "tap-template", "template": "start_btn", "threshold": 0.72, "after_sleep_ms": 4500, "reason": "开始加工24份"},
+    {"action": "tap-template", "template": "popup_ok", "threshold": 0.70, "after_sleep_ms": 1200, "reason": "关闭获得物资弹窗"}
+  ]
+}

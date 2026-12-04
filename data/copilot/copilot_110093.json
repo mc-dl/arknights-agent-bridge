@@ -1,0 +1,284 @@
+{
+  "version": 3,
+  "stage_name": "act55side_s02",
+  "difficulty": 3,
+  "minimum_required": "v6.0.0",
+  "doc": {
+    "title": "时间啊，向前！ - TL-S-2 - 霜解",
+    "details": "https://www.bilibili.com/video/BV15zsJ61EvM"
+  },
+  "opers": [
+    {
+      "name": "塔露拉",
+      "skill": 2,
+      "requirements": {
+        "elite": 2,
+        "level": 60,
+        "skill_level": 7,
+        "module": -1,
+        "potentiality": 1
+      }
+    },
+    {
+      "name": "乌尔比安",
+      "skill": 2,
+      "requirements": {
+        "elite": 2,
+        "level": 60,
+        "skill_level": 10,
+        "module": 1,
+        "potentiality": 1
+      }
+    },
+    {
+      "name": "歌蕾蒂娅",
+      "skill": 1,
+      "requirements": {
+        "elite": 2,
+        "level": 60,
+        "skill_level": 7,
+        "module": 1,
+        "potentiality": 1
+      }
+    },
+    {
+      "name": "浊心斯卡蒂",
+      "skill": 2,
+      "requirements": {
+        "elite": 2,
+        "level": 60,
+        "skill_level": 10,
+        "module": -1,
+        "potentiality": 1
+      }
+    },
+    {
+      "name": "澄闪",
+      "skill": 2,
+      "requirements": {
+        "elite": 2,
+        "level": 60,
+        "skill_level": 7,
+        "module": -1,
+        "potentiality": 1
+      }
+    },
+    {
+      "name": "可露希尔",
+      "skill": 2,
+      "skill_usage": 2,
+      "requirements": {
+        "elite": 2,
+        "level": 60,
+        "skill_level": 10,
+        "module": -1,
+        "potentiality": 1
+      }
+    },
+    {
+      "name": "桃金娘",
+      "skill": 1,
+      "skill_usage": 2,
+      "skill_times": 3,
+      "requirements": {
+        "elite": 2,
+        "level": 1,
+        "skill_level": 10,
+        "module": -1,
+        "potentiality": 1
+      }
+    },
+    {
+      "name": "圣聆初雪",
+      "skill": 2,
+      "requirements": {
+        "elite": 2,
+        "level": 60,
+        "skill_level": 10,
+        "module": -1,
+        "potentiality": 1
+      }
+    },
+    {
+      "name": "纯烬艾雅法拉",
+      "skill": 1,
+      "requirements": {
+        "elite": 2,
+        "level": 60,
+        "skill_level": 10,
+        "module": -1,
+        "potentiality": 1
+      }
+    },
+    {
+      "name": "黍",
+      "skill": 1,
+      "requirements": {
+        "elite": 2,
+        "level": 60,
+        "skill_level": 10,
+        "module": -1,
+        "potentiality": 1
+      }
+    }
+  ],
+  "groups": [],
+  "actions": [
+    {
+      "name": "可露希尔",
+      "type": "Deploy",
+      "location": [
+        3,
+        4
+      ],
+      "direction": "Right"
+    },
+    {
+      "name": "指挥中心",
+      "type": "Deploy",
+      "location": [
+        4,
+        5
+      ],
+      "direction": "None"
+    },
+    {
+      "name": "桃金娘",
+      "type": "Deploy",
+      "location": [
+        3,
+        6
+      ],
+      "direction": "Right"
+    },
+    {
+      "type": "SpeedUp"
+    },
+    {
+      "name": "黍",
+      "type": "Deploy",
+      "location": [
+        5,
+        5
+      ],
+      "direction": "Right"
+    },
+    {
+      "name": "浊心斯卡蒂",
+      "type": "Deploy",
+      "location": [
+        5,
+        4
+      ],
+      "direction": "Right"
+    },
+    {
+      "name": "塔露拉",
+      "type": "Deploy",
+      "location": [
+        5,
+        6
+      ],
+      "direction": "Right"
+    },
+    {
+      "name": "纯烬艾雅法拉",
+      "type": "Deploy",
+      "location": [
+        4,
+        4
+      ],
+      "direction": "Right"
+    },
+    {
+      "name": "圣聆初雪",
+      "type": "Deploy",
+      "location": [
+        6,
+        5
+      ],
+      "direction": "Left"
+    },
+    {
+      "type": "Retreat",
+      "location": [
+        3,
+        4
+      ]
+    },
+    {
+      "name": "自爆榴弹",
+      "type": "Deploy",
+      "location": [
+        4,
+        5
+      ],
+      "direction": "None"
+    },
+    {
+      "name": "自爆榴弹",
+      "type": "Deploy",
+      "location": [
+        6,
+        2
+      ],
+      "direction": "None"
+    },
+    {
+      "name": "乌尔比安",
+      "type": "Deploy",
+      "location": [
+        7,
+        3
+      ],
+      "direction": "Left"
+    },
+    {
+      "name": "歌蕾蒂娅",
+      "type": "Deploy",
+      "location": [
+        6,
+        2
+      ],
+      "direction": "Down"
+    },
+    {
+      "type": "Retreat",
+      "location": [
+        3,
+        6
+      ]
+    },
+    {
+      "name": "澄闪",
+      "type": "Deploy",
+      "location": [
+        6,
+        4
+      ],
+      "direction": "Down"
+    },
+    {
+      "name": "自爆榴弹",
+      "type": "Deploy",
+      "location": [
+        1,
+        4
+      ],
+      "direction": "None"
+    },
+    {
+      "name": "自爆榴弹",
+      "type": "Deploy",
+      "location": [
+        8,
+        5
+      ],
+      "direction": "None",
+      "kills": 35
+    },
+    {
+      "type": "SkillDaemon"
+    }
+  ]
+}

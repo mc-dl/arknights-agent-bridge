@@ -1,0 +1,18 @@
+{
+  "name": "open-cyclo-panel",
+  "description": "打开环烃预制体加工面板（份数待人工确认，不加最多）",
+  "steps": [
+    {"action": "tap", "x": 920, "y": 660, "match_mode": "outline", "after_sleep_ms": 2000, "reason": "点中央配方槽开列表"},
+    {"action": "settle", "max_wait_ms": 8000, "threshold": 0.03},
+    {"action": "tap", "x": 170, "y": 372, "match_mode": "outline", "after_sleep_ms": 2000, "reason": "切精英材料分类"},
+    {"action": "settle", "max_wait_ms": 8000, "threshold": 0.03},
+    {"action": "tap", "x": 1755, "y": 60, "match_mode": "outline", "after_sleep_ms": 1500, "reason": "打开品质筛选"},
+    {"action": "settle", "max_wait_ms": 6000, "threshold": 0.03},
+    {"action": "tap", "x": 1755, "y": 427, "match_mode": "outline", "after_sleep_ms": 2000, "reason": "选杰出品质"},
+    {"action": "settle", "max_wait_ms": 8000, "threshold": 0.03},
+    {"action": "tap", "x": 1400, "y": 555, "match_mode": "outline", "after_sleep_ms": 2500, "reason": "点环烃预制体配方卡"},
+    {"action": "settle", "max_wait_ms": 6000, "threshold": 0.03},
+    {"action": "tap", "x": 1195, "y": 628, "match_mode": "outline", "after_sleep_ms": 2500, "reason": "跳转加工面板"},
+    {"action": "settle", "max_wait_ms": 8000, "threshold": 0.03}
+  ]
+}

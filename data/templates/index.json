@@ -1,0 +1,492 @@
+{
+  "home_base": {
+    "file": "home_base.png",
+    "box": [
+      1390,
+      800,
+      1810,
+      910
+    ],
+    "width": 420,
+    "height": 110,
+    "source_observation": "obs_44437b6ddabb44678518b40729c1180c",
+    "note": "主页基建tile",
+    "created_at": 1794222226.8713653
+  },
+  "base_workshop": {
+    "file": "base_workshop.png",
+    "box": [
+      1000,
+      375,
+      1230,
+      490
+    ],
+    "width": 230,
+    "height": 115,
+    "source_observation": "obs_46f602cd1282490ebb86dcb1fa2b0cbf",
+    "note": "加工站卡片(obs_46f602cd验证过1110,430可进入)",
+    "created_at": 1794224149.2999725
+  },
+  "base_workshop_alt": {
+    "file": "base_workshop_alt.png",
+    "box": [
+      980,
+      370,
+      1290,
+      500
+    ],
+    "width": 310,
+    "height": 130,
+    "source_observation": "obs_79c6d5710b5342e78252aec24adb9b24",
+    "note": "基建总览中列加工站",
+    "created_at": 1794222228.5057662
+  },
+  "room_craft": {
+    "file": "room_craft.png",
+    "box": [
+      60,
+      780,
+      350,
+      1010
+    ],
+    "width": 290,
+    "height": 230,
+    "source_observation": "obs_009a55a30d054193883b27614abf47ac",
+    "note": "加工卡片主体(中心205,895可点)",
+    "created_at": 1794225060.0583186
+  },
+  "panel_slot": {
+    "file": "panel_slot.png",
+    "box": [
+      850,
+      700,
+      1040,
+      860
+    ],
+    "width": 190,
+    "height": 160,
+    "source_observation": "obs_f6eca74423a44a739e4fb1c3a5641a54",
+    "note": "加工面板中央空槽(实测位置)",
+    "created_at": 1794232909.538202
+  },
+  "cat_skill": {
+    "file": "cat_skill.png",
+    "box": [
+      30,
+      430,
+      210,
+      560
+    ],
+    "width": 180,
+    "height": 130,
+    "source_observation": "obs_2513ddb3d48645159371e6720969e612",
+    "note": "配方列表技巧概要分类",
+    "created_at": 1794222230.6225579
+  },
+  "card_vol3": {
+    "file": "card_vol3.png",
+    "box": [
+      1140,
+      200,
+      1350,
+      360
+    ],
+    "width": 210,
+    "height": 160,
+    "source_observation": "obs_1c3b738bb41e40f2824da904f424ba71",
+    "note": "卷3配方卡",
+    "created_at": 1794222231.555017
+  },
+  "goto_btn": {
+    "file": "goto_btn.png",
+    "box": [
+      1130,
+      590,
+      1270,
+      665
+    ],
+    "width": 140,
+    "height": 75,
+    "source_observation": "obs_7dc1314b6c11421f8c42a378866c7e84",
+    "note": "详情弹窗跳转",
+    "created_at": 1794222232.2755544
+  },
+  "plus_btn": {
+    "file": "plus_btn.png",
+    "box": [
+      1560,
+      340,
+      1700,
+      420
+    ],
+    "width": 140,
+    "height": 80,
+    "source_observation": "obs_80a50222571a4fc9824e0582f9d64a65",
+    "note": "加工份数加号",
+    "created_at": 1794222232.9113803
+  },
+  "start_btn": {
+    "file": "start_btn.png",
+    "box": [
+      1600,
+      880,
+      1880,
+      1010
+    ],
+    "width": 280,
+    "height": 130,
+    "source_observation": "obs_8642889df2d449d09a8f506e067a216d",
+    "note": "开始加工",
+    "created_at": 1794222233.5242314
+  },
+  "popup_ok": {
+    "file": "popup_ok.png",
+    "box": [
+      855,
+      845,
+      1035,
+      975
+    ],
+    "width": 180,
+    "height": 130,
+    "source_observation": "obs_454d1b20e70741b080e23836d817f951",
+    "note": "获得物资弹窗确认✓",
+    "created_at": 1794234434.305779
+  },
+  "training_room": {
+    "file": "training_room.png",
+    "box": [
+      980,
+      650,
+      1290,
+      760
+    ],
+    "width": 310,
+    "height": 110,
+    "source_observation": "obs_79c6d5710b5342e78252aec24adb9b24",
+    "note": "基建总览训练室",
+    "created_at": 1794222235.057721
+  },
+  "claim_done": {
+    "file": "claim_done.png",
+    "box": [
+      530,
+      930,
+      760,
+      1010
+    ],
+    "width": 230,
+    "height": 80,
+    "source_observation": "obs_68473ff1f0fb4f37a0966765a28df694",
+    "note": "训练完成按钮",
+    "created_at": 1794222235.9739048
+  },
+  "op_top": {
+    "file": "op_top.png",
+    "box": [
+      620,
+      110,
+      760,
+      320
+    ],
+    "width": 140,
+    "height": 210,
+    "source_observation": "obs_a54a8678e0bf437987c22b7b9e42d197",
+    "note": "干员选择左上",
+    "created_at": 1794222236.58161
+  },
+  "op_bottom": {
+    "file": "op_bottom.png",
+    "box": [
+      620,
+      620,
+      760,
+      900
+    ],
+    "width": 140,
+    "height": 280,
+    "source_observation": "obs_a54a8678e0bf437987c22b7b9e42d197",
+    "note": "干员选择左下",
+    "created_at": 1794222237.4336152
+  },
+  "base_activity": {
+    "file": "base_activity.png",
+    "box": [
+      1790,
+      370,
+      1920,
+      500
+    ],
+    "width": 130,
+    "height": 130,
+    "source_observation": "obs_79c6d5710b5342e78252aec24adb9b24",
+    "note": "活动室卡片(勿用于加工站)",
+    "created_at": 1794224149.953581
+  },
+  "label_workshop": {
+    "file": "label_workshop.png",
+    "box": [
+      1048,
+      393,
+      1152,
+      437
+    ],
+    "width": 104,
+    "height": 44,
+    "source_observation": "obs_2adab546443c4e5ca8e0550f5aa83ecb",
+    "note": "加工站标签文字(布局无关)",
+    "created_at": 1794232070.4961262
+  },
+  "label_training": {
+    "file": "label_training.png",
+    "box": [
+      1048,
+      683,
+      1152,
+      727
+    ],
+    "width": 104,
+    "height": 44,
+    "source_observation": "obs_2adab546443c4e5ca8e0550f5aa83ecb",
+    "note": "训练室标签文字",
+    "created_at": 1794232071.4245503
+  },
+  "panel_vol3": {
+    "file": "panel_vol3.png",
+    "box": [
+      855,
+      730,
+      1030,
+      790
+    ],
+    "width": 175,
+    "height": 60,
+    "source_observation": "obs_60fa1654beb64eef9aaac0090fd0de75",
+    "note": "面板已载入卷3的产物标签",
+    "created_at": 1794233715.8357568
+  },
+  "label_workshop_dim": {
+    "file": "label_workshop_dim.png",
+    "box": [
+      1565,
+      398,
+      1655,
+      440
+    ],
+    "width": 90,
+    "height": 42,
+    "source_observation": "obs_e0826131c4db416582b7e317c09a0cf2",
+    "note": "加工站标签(暗色总览模式)",
+    "created_at": 1794238796.441366
+  },
+  "page_home": {
+    "file": "page_home.png",
+    "box": [
+      1040,
+      415,
+      1185,
+      470
+    ],
+    "width": 145,
+    "height": 55,
+    "source_observation": "obs_54b6d461606d4189b816ea509cf82f03",
+    "note": "主页编队tile文字区",
+    "created_at": 1794244137.4130938
+  },
+  "page_base_bright": {
+    "file": "page_base_bright.png",
+    "box": [
+      1160,
+      200,
+      1390,
+      340
+    ],
+    "width": 230,
+    "height": 140,
+    "source_observation": "obs_2adab546443c4e5ca8e0550f5aa83ecb",
+    "note": "亮色总览控制中枢",
+    "created_at": 1794244138.0513847
+  },
+  "page_base_dim": {
+    "file": "page_base_dim.png",
+    "box": [
+      960,
+      200,
+      1330,
+      370
+    ],
+    "width": 370,
+    "height": 170,
+    "source_observation": "obs_e0826131c4db416582b7e317c09a0cf2",
+    "note": "暗色总览控制中枢",
+    "created_at": 1794244138.940657
+  },
+  "page_room_sign": {
+    "file": "page_room_sign.png",
+    "box": [
+      1125,
+      395,
+      1285,
+      475
+    ],
+    "width": 160,
+    "height": 80,
+    "source_observation": "obs_823e7dc0c0b54c52be9ceba18bc0bfa2",
+    "note": "加工站R.I.I.C招牌",
+    "created_at": 1794244139.5732317
+  },
+  "page_corridor": {
+    "file": "page_corridor.png",
+    "box": [
+      700,
+      220,
+      1250,
+      420
+    ],
+    "width": 550,
+    "height": 200,
+    "source_observation": "obs_e6fbbf14edc5408ca8431ca167268ec4",
+    "note": "中枢走廊玻璃门",
+    "created_at": 1794244140.2866127
+  },
+  "popup_title": {
+    "file": "popup_title.png",
+    "box": [
+      880,
+      175,
+      1045,
+      245
+    ],
+    "width": 165,
+    "height": 70,
+    "source_observation": "obs_7b836fa338104eb69616b4865d356dfd",
+    "note": "获得物资弹窗标题(稳定文字)",
+    "created_at": 1794247065.783966
+  },
+  "page_home2": {
+    "file": "page_home2.png",
+    "box": [
+      1110,
+      165,
+      1500,
+      400
+    ],
+    "width": 390,
+    "height": 235,
+    "source_observation": "obs_faa2bf3894594e22a8febfdac5c11241",
+    "note": "主页终端白面板",
+    "created_at": 1794248407.8517237
+  },
+  "page_base_title": {
+    "file": "page_base_title.png",
+    "box": [
+      1000,
+      190,
+      1340,
+      300
+    ],
+    "width": 340,
+    "height": 110,
+    "source_observation": "obs_2adab546443c4e5ca8e0550f5aa83ecb",
+    "note": "基建控制中枢标题带5.0",
+    "created_at": 1794248408.7378106
+  },
+  "page_settings": {
+    "file": "page_settings.png",
+    "box": [
+      330,
+      20,
+      720,
+      120
+    ],
+    "width": 390,
+    "height": 100,
+    "source_observation": "obs_6793384225ec4547a78052bcdf616fe4",
+    "note": "设置页标题栏",
+    "created_at": 1794249341.6877296
+  },
+  "card_chiral": {
+    "file": "card_chiral.png",
+    "box": [
+      380,
+      400,
+      700,
+      560
+    ],
+    "width": 320,
+    "height": 160,
+    "source_observation": "obs_e2335d848f1e49d19817a718b7c2f4bd",
+    "note": "手性屈光体卡片(紫)",
+    "created_at": 1794277700.2636514
+  },
+  "card_cyclo": {
+    "file": "card_cyclo.png",
+    "box": [
+      1140,
+      400,
+      1460,
+      560
+    ],
+    "width": 320,
+    "height": 160,
+    "source_observation": "obs_e2335d848f1e49d19817a718b7c2f4bd",
+    "note": "环烃预制体卡片(紫)",
+    "created_at": 1794277700.9439032
+  },
+  "card_fiber": {
+    "file": "card_fiber.png",
+    "box": [
+      380,
+      660,
+      700,
+      820
+    ],
+    "width": 320,
+    "height": 160,
+    "source_observation": "obs_e2335d848f1e49d19817a718b7c2f4bd",
+    "note": "固化纤维板卡片(紫)",
+    "created_at": 1794277701.9770472
+  },
+  "card_phase": {
+    "file": "card_phase.png",
+    "box": [
+      380,
+      120,
+      700,
+      280
+    ],
+    "width": 320,
+    "height": 160,
+    "source_observation": "obs_c2260bfc842f4a2db95b5b4edb2b1a89",
+    "note": "重相位对映体卡片(金)",
+    "created_at": 1794277702.6252353
+  },
+  "battle_failed": {
+    "file": "battle_failed.png",
+    "box": [
+      220,
+      400,
+      700,
+      620
+    ],
+    "width": 480,
+    "height": 220,
+    "source_observation": "obs_933b455635dc4b838c3d35ad8900c7b9",
+    "note": "战斗失败MISSION FAILED标识",
+    "created_at": 1794596315.272258
+  },
+  "reward_pending": {
+    "file": "reward_pending.png",
+    "box": [
+      1270,
+      600,
+      1445,
+      770
+    ],
+    "width": 175,
+    "height": 170,
+    "source_observation": "obs_c54189a3ac414b90833b2a5d2d170b79",
+    "note": "突袭报酬未获得(三星获得图标)",
+    "created_at": 1794596389.249157
+  }
+}
