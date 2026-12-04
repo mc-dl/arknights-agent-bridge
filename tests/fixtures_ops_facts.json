@@ -1,0 +1,12 @@
+{
+  "input_rules": {
+    "text": "对本游戏：input tap 与 input swipe 默认源被忽略；input touchscreen tap 对 UI 有效（导航/tab/弹窗实测）。",
+    "title": "输入编码规则",
+    "tags": "input encoding touchscreen"
+  },
+  "claim_rules": {
+    "text": "任务页领取按钮当日领完后无响应属正常（灰印章），04:00 刷新后重置；第一行按钮中心 (1585,188)。",
+    "title": "领取语义",
+    "tags": "claim tasks coordinates"
+  }
+}
