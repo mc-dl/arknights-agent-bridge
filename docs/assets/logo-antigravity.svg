@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Arknights Agent Bridge — Antigravity concept</title>
+  <desc id="desc">A shield-shaped keystone bearing a terminal prompt anchors an abstract suspension bridge.</desc>
+  <defs>
+    <linearGradient id="span" x1="70" y1="119" x2="407" y2="394" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#0b1220"/>
+  <path d="M105 127v170m302-170v170M71 280h370M105 133q25 62 81 87m221-87q-25 62-81 87"
+        fill="none" stroke="url(#span)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M256 151l88 34v86c0 61-32 105-88 139-56-34-88-78-88-139v-86Z"
+        fill="url(#span)" stroke="#0b1220" stroke-width="12" stroke-linejoin="round"/>
+  <path d="m211 228 34 33-34 33m57 0h33"
+        fill="none" stroke="#0b1220" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

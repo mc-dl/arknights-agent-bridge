@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="t d">
+  <title id="t">Arknights Agent Bridge</title>
+  <desc id="d">A solid monogram A with a diamond counter: agent, bridge, originium.</desc>
+  <defs>
+    <linearGradient id="ink" x1="96" y1="96" x2="416" y2="416" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0e7490"/><stop offset="1" stop-color="#4338ca"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#ffffff"/>
+  <path d="M256 88 436 424h-96l-22-44h-124l-22 44H76Z" fill="url(#ink)"/>
+  <path d="M256 222l30 42-30 42-30-42Z" fill="#ffffff"/>
+</svg>

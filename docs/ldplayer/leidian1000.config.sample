@@ -1,0 +1,20 @@
+{
+  "_comment": "Sanitized LDPlayer 9 instance config (instance 1000). IMEI/IMSI/MAC/AndroidId/shared paths removed. Copy relevant keys into 安装目录\\vms\\config\\leidian<index>.config or set them in LDPlayer GUI.",
+  "advancedSettings.resolution": { "width": 1920, "height": 1080 },
+  "advancedSettings.resolutionDpi": 280,
+  "advancedSettings.cpuCount": 8,
+  "advancedSettings.memorySize": 8192,
+  "basicSettings.fps": 60,
+  "basicSettings.astc": true,
+  "basicSettings.verticalSync": false,
+  "basicSettings.rootMode": true,
+  "basicSettings.adbDebug": 1,
+  "basicSettings.autoRotate": true,
+  "basicSettings.autoRun": false,
+  "basicSettings.lockWindow": false,
+  "basicSettings.disableMouseFastOpt": true,
+  "networkSettings.networkEnable": true,
+  "statusSettings.closeOption": 0,
+  "basicSettings.firstRun": false,
+  "statusSettings.isNewPlayer": false
+}

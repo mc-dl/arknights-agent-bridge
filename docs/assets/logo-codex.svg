@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Arknights Agent Bridge — Codex concept</title>
+  <desc id="desc">A shield surrounds a terminal prompt and a bridge arch. A small angular crystal sits beneath the bridge.</desc>
+  <defs>
+    <linearGradient id="ink" x1="100" y1="98" x2="411" y2="414" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#0b1220"/>
+  <path d="M256 71 406 127v108c0 93-53 159-150 206-97-47-150-113-150-206V127Z"
+        fill="none" stroke="url(#ink)" stroke-width="24" stroke-linejoin="round"/>
+  <path d="m199 163 39 36-39 36m68 0h45"
+        fill="none" stroke="#ecfeff" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M137 287h238m-190 60c10-32 36-60 71-60s61 28 71 60"
+        fill="none" stroke="url(#ink)" stroke-width="21" stroke-linecap="round"/>
+  <path d="m256 324 22 24-22 28-22-28Z" fill="#a5f3fc"/>
+</svg>
