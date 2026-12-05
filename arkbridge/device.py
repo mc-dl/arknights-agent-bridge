@@ -54,6 +54,16 @@ class Device:
         self.output_dir = Path(output_dir).resolve()
         self.timeout = timeout
         self.last_capture: dict | None = None
+        # Optional provenance for captures (stage code, turn index, ...). Callers that
+        # know where the game is should set this so every screenshot is self-describing;
+        # without it downstream evaluation cannot tell which stage a frame belongs to.
+        self.capture_context: dict = {}
+
+    def set_capture_context(self, **values) -> None:
+        """Attach provenance to every later capture; empty values are dropped."""
+        self.capture_context = {
+            key: value for key, value in values.items() if value not in (None, '')
+        }
 
     def _run(self, arguments: list[str]) -> bytes:
         return subprocess.run(
@@ -78,6 +88,8 @@ class Device:
             'captured_at': time.time(), 'sha256': hashlib.sha256(payload).hexdigest(),
             'coordinate_frame': 'android_guest_pixels',
         }
+        if self.capture_context:
+            record['context'] = dict(self.capture_context)
         self.last_capture = record
         return dict(record)
 

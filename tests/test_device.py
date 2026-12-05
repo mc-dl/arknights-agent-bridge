@@ -140,3 +140,20 @@ class DeviceTests(unittest.TestCase):
             before=path.read_bytes()
             lock.retain()
         self.assertEqual(path.read_bytes(),before)
+
+    def test_capture_context_is_recorded_when_set(self):
+        content = png()
+        with patch('arkbridge.device.subprocess.run', return_value=subprocess.CompletedProcess([], 0, content, b'')):
+            device = self.module.Device('adb.exe', '127.0.0.1:5555', self.temporary.name)
+            device.set_capture_context(stage='DS-1', turn=3, battle_index=None)
+            record = device.capture()
+        self.assertEqual(record['context'], {'stage': 'DS-1', 'turn': 3})
+        self.assertNotIn('battle_index', record['context'])
+
+    def test_capture_without_context_has_no_context_key(self):
+        content = png()
+        with patch('arkbridge.device.subprocess.run', return_value=subprocess.CompletedProcess([], 0, content, b'')):
+            device = self.module.Device('adb.exe', '127.0.0.1:5555', self.temporary.name)
+            record = device.capture()
+        self.assertNotIn('context', record)
+
