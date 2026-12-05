@@ -45,3 +45,34 @@ python ark.py ask "报告当前界面" --allow-api --screenshot
 `doctor` 在选择本地模型或配置本地地址时，对其执行一次 `GET /v1/models`，网络 I/O 超时为 2 秒。输出的 `model.local` 包含配置的模型 ID、服务公布的 ID 和可达性，连接失败或模型缺失时给出提示。探测仅请求模型列表。
 
 本地模式默认使用普通文本和图片 chat。服务启用了 OpenAI 兼容的函数调用时，可加 `--model-tools`。截图发送仍需 `--allow-api`。默认的 `cloud` 模式继续读取 `ARK_MODEL_BASE_URL`、`ARK_MODEL_ID` 和 `DEEPSEEK_API_KEY`。
+
+### 按需启动
+
+服务通常关闭。一次冷启动约 77 秒，实际耗时取决于共享 GPU 状态。使用结束后停服释放显存。
+
+1. 在一个 PowerShell 窗口建立隧道，保持窗口开启。将 `<server>` 替换为你在 SSH 配置中的主机别名。
+
+   ```powershell
+   ssh -N -o ExitOnForwardFailure=yes -L 18100:127.0.0.1:8100 "<server>"
+   ```
+
+2. 在另一个窗口，从 bridge 仓库运行启动检查，再调用模型。下面的远端相对路径从 SSH 登录目录解析，按实际部署调整。
+
+   ```powershell
+   $env:ARK_LOCAL_LLM_SSH_HOST = "<server>"
+   $env:ARK_LOCAL_LLM_START_SCRIPT = "server/start_local_llm.sh"
+   python tools/ensure_local_llm.py
+   if ($LASTEXITCODE -eq 0) {
+       python ark.py ask "你好" --provider local --allow-api
+   }
+   ```
+
+   工具以 2 秒网络 I/O 超时探测 `http://127.0.0.1:18100/v1/models`。已公布 `arknights-vl` 时直接返回。否则以现有 SSH 配置和密钥或 agent 调用远端脚本，再等待隧道端的模型目录就绪。默认启动预算为 240 秒。可用 `--ssh-host`、`--ssh-port` 或环境变量 `ARK_LOCAL_LLM_SSH_HOST`、`ARK_LOCAL_LLM_SSH_PORT` 指定连接。修改 `--local-port` 或 `--service-port` 时同步调整端口转发和 `ask` 的本地地址。
+
+3. 确认共享服务的本轮请求已结束后停服，再用 Ctrl+C 关闭隧道。若指定了非默认 SSH 端口或服务器脚本路径，停服时使用相同部署配置。
+
+   ```powershell
+   ssh "<server>" "bash server/stop_local_llm.sh"
+   ```
+
+返回码 `2` 表示 SSH 配置或连接问题，`3` 表示远端启动失败或超时，`4` 表示远端启动日志报告显存不足，`5` 表示远端报告已就绪但本地目录未就绪，此时检查隧道、端口和模型 ID。
