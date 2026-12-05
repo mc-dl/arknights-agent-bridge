@@ -58,6 +58,17 @@ class Device:
         # know where the game is should set this so every screenshot is self-describing;
         # without it downstream evaluation cannot tell which stage a frame belongs to.
         self.capture_context: dict = {}
+        # Allow provenance to be supplied without threading it through every action:
+        # the battle runner sets ARK_CAPTURE_STAGE / ARK_CAPTURE_TURN for the duration of
+        # a stage. Explicit set_capture_context()/env values win over nothing else, so a
+        # caller can still override per Device instance.
+        env_context = {
+            'stage': os.environ.get('ARK_CAPTURE_STAGE'),
+            'turn': os.environ.get('ARK_CAPTURE_TURN'),
+        }
+        self.capture_context.update({
+            key: value for key, value in env_context.items() if value not in (None, '')
+        })
 
     def set_capture_context(self, **values) -> None:
         """Attach provenance to every later capture; empty values are dropped."""

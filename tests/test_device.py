@@ -150,6 +150,14 @@ class DeviceTests(unittest.TestCase):
         self.assertEqual(record['context'], {'stage': 'DS-1', 'turn': 3})
         self.assertNotIn('battle_index', record['context'])
 
+    def test_capture_context_can_come_from_environment(self):
+        content = png()
+        with patch('arkbridge.device.subprocess.run', return_value=subprocess.CompletedProcess([], 0, content, b'')), \
+             patch.dict('os.environ', {'ARK_CAPTURE_STAGE': 'act56side_05', 'ARK_CAPTURE_TURN': '12'}):
+            device = self.module.Device('adb.exe', '127.0.0.1:5555', self.temporary.name)
+            record = device.capture()
+        self.assertEqual(record['context'], {'stage': 'act56side_05', 'turn': '12'})
+
     def test_capture_without_context_has_no_context_key(self):
         content = png()
         with patch('arkbridge.device.subprocess.run', return_value=subprocess.CompletedProcess([], 0, content, b'')):
