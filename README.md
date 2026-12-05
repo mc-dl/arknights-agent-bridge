@@ -82,6 +82,16 @@ copy config.example.json config.local.json
 
 > 雷电模拟器的安装、分辨率与「截图增强」配置见 [`docs/ldplayer-setup.md`](docs/ldplayer-setup.md)。
 
+## 本地模型服务
+
+Windows PowerShell 中先启动隧道并保持窗口运行。将 `<server>` 替换为你的 SSH 主机名或别名。
+
+```powershell
+ssh -N -L 18100:127.0.0.1:8100 "<server>"
+```
+
+在另一个窗口运行 `python ark.py ask "你好" --provider local --allow-api`，默认连接 `http://127.0.0.1:18100/v1` 的 `arknights-vl`，无需密钥。可加 `--screenshot` 发送当前画面。设置 `$env:ARK_MODEL_PROVIDER = "local"` 后，`python ark.py doctor` 会检查本地模型列表。更多选项见 [模型接口文档](docs/model-api.md)。
+
 ## Agent 接入
 
 ### MCP（推荐）

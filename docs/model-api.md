@@ -6,7 +6,7 @@
 
 已实测可用端点（密钥自备、凭密钥环境变量名传入）：DeepSeek 官方 `https://api.deepseek.com`（模型 `deepseek-flash` / `deepseek-v4-pro` / `deepseek-chat`；不支持 `deepseek-v4.1-flash` 名称）；OpenCode Go 套餐 `https://opencode.ai/inference/go/openai/v1`（模型 `deepseek-v4.1-flash` / `glm-5.3-flash`，按月度额度计费）。注意 `https://opencode.ai/zen/v1` 是另一个按量计费池，Go 套餐额度不覆盖，返回 402。每个请求固定发送自报 `User-Agent: arkbridge/…` 与进程内稳定的 `x-opencode-session` 会话头——这是 Go 网关的合法客户端识别要求（见 https://opencode.ai/v2/docs/console/go/ ）。
 
-客户端必须显式设置 `allow_api=True` 才能发送请求；CLI 对应 `--allow-api`。导入模块、创建客户端和离线测试均不触发请求。远程地址必须为 HTTPS；localhost HTTP 可用于独立部署的视觉模型，且可无密钥。请求失败不自动重试，避免意外增加付费调用。每轮默认最多2048输出token，但费用仍由服务端计费规则决定。
+客户端必须显式设置 `allow_api=True` 才能发送请求；CLI 对应 `--allow-api`。导入模块、创建客户端和离线测试均不触发请求。云端远程地址使用 HTTPS；本地模式的连接与认证规则见下文。请求失败不自动重试，避免意外增加付费调用。每轮默认最多2048输出token，但费用仍由服务端计费规则决定。
 
 客户端禁止所有HTTP重定向，包括同站跳转，避免将Authorization或画面转发给其他地址；请直接配置最终模型URL。服务端 `finish_reason` 保存在客户端 `last_response_metadata` 中，不注入 assistant 协议消息。Agent 将 `length` 标记为 `incomplete`、`content_filter` 标记为 `content_filtered`，未知或与工具调用不一致的结束原因标记为 `provider_error`，这些响应中的工具一律不分发。缺少该元数据的离线回放客户端保留原有行为；真实服务端缺少结束原因则按异常处理。
 
@@ -23,3 +23,25 @@
 `run` 返回 `status,answer,messages,rounds,tool_calls,executed`。`messages` 包含图像与服务端协议字段，调用方不应默认写入公开日志；CLI应只显示 `answer` 和必要状态。达到轮数或工具数上限时停止，返回明确状态，不声称完成任务。
 
 离线测试：`python -m unittest discover -s tests -p test_agent.py -v`，使用文本回放和临时 localhost HTTP 服务，无需账号、API key或付费模型调用。
+
+## 本地模型服务
+
+Windows 上先打开一个 PowerShell 窗口，建立 SSH 隧道并保持窗口运行。将 `<server>` 替换为你的 SSH 主机名或 SSH 别名。
+
+```powershell
+ssh -N -L 18100:127.0.0.1:8100 "<server>"
+```
+
+在另一个 PowerShell 窗口运行以下命令。选择 `local` 后默认连接 `http://127.0.0.1:18100/v1`，模型 ID 为 `arknights-vl`，请求省略 `Authorization`。
+
+```powershell
+$env:ARK_MODEL_PROVIDER = "local"
+python ark.py doctor
+python ark.py ask "报告当前界面" --allow-api --screenshot
+```
+
+也可单次运行 `python ark.py ask "你好" --provider local --allow-api`。本地地址和模型可通过 `--base-url` / `--model`、环境变量 `ARK_LOCAL_MODEL_BASE_URL` / `ARK_LOCAL_MODEL_ID`、或 `config.local.json` 中的 `local_base_url` / `local_model` 配置，优先级依次递减。私有局域网也可使用明确配置的免认证 HTTP 端点。需要密钥时使用 HTTPS 或本机隧道，并用 `--api-key-env`、`ARK_LOCAL_MODEL_API_KEY_ENV` 或 `local_api_key_env` 指定密钥的环境变量名；空字符串省略认证头。
+
+`doctor` 在选择本地模型或配置本地地址时，对其执行一次 `GET /v1/models`，网络 I/O 超时为 2 秒。输出的 `model.local` 包含配置的模型 ID、服务公布的 ID 和可达性，连接失败或模型缺失时给出提示。探测仅请求模型列表。
+
+本地模式默认使用普通文本和图片 chat。服务启用了 OpenAI 兼容的函数调用时，可加 `--model-tools`。截图发送仍需 `--allow-api`。默认的 `cloud` 模式继续读取 `ARK_MODEL_BASE_URL`、`ARK_MODEL_ID` 和 `DEEPSEEK_API_KEY`。
