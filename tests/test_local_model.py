@@ -13,6 +13,10 @@ from arkbridge.model import ModelClient, ModelConfig
 
 
 def test_local_http_sends_image_chat_without_cloud_credentials(monkeypatch):
+    # The test asserts that config-file values are used, so ambient ARK_LOCAL_MODEL_*
+    # overrides (e.g. a developer pointing at a real SSH tunnel) must be cleared first.
+    for name in ("ARK_LOCAL_MODEL_BASE_URL", "ARK_LOCAL_MODEL_ID", "ARK_LOCAL_MODEL_API_KEY_ENV"):
+        monkeypatch.delenv(name, raising=False)
     monkeypatch.setenv("DEEPSEEK_API_KEY", "fixture-only")
     config = ModelConfig.from_provider(
         Config(local_base_url="http://local.example:8100/v1", local_model="arknights-vl"),
