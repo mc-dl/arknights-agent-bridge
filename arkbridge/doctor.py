@@ -1,9 +1,10 @@
-"""Read-only local installation/device/index checks, without model requests."""
+"""Read-only installation, device, index and optional local model catalog checks."""
 import os
 import sqlite3
 import subprocess
 
 from .maa import admission_report
+from .model import ModelConfig, probe_local_models
 
 
 def doctor(config):
@@ -14,6 +15,9 @@ def doctor(config):
               'model': {'model_id': os.environ.get('ARK_MODEL_ID', 'deepseek-flash'),
                         'DEEPSEEK_API_KEY_present': bool(os.environ.get('DEEPSEEK_API_KEY')),
                         'vision_configured': bool(config.vision_base_url and config.vision_model)}}
+    if config.local_base_url or os.environ.get('ARK_LOCAL_MODEL_BASE_URL') or os.environ.get('ARK_MODEL_PROVIDER') == 'local':
+        local_config = ModelConfig.from_provider(config, 'local')
+        result['model']['local'] = probe_local_models(local_config)
     index = config.dataset_root / 'data/index/rag.sqlite'
     if index.is_file():
         try:

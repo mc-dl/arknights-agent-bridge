@@ -12,5 +12,9 @@
   "reset_hour": 4,
   "vision_base_url": "",
   "vision_model": "",
-  "vision_api_key_env": "ARK_VISION_API_KEY"
+  "vision_api_key_env": "ARK_VISION_API_KEY",
+  "_comment_local_model": "Example: local_base_url=http://127.0.0.1:18100/v1, local_model=arknights-vl. Leave local_api_key_env empty for no Authorization header.",
+  "local_base_url": "",
+  "local_model": "",
+  "local_api_key_env": ""
 }

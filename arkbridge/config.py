@@ -23,11 +23,18 @@ class Config:
     vision_base_url: str = ''
     vision_model: str = ''
     vision_api_key_env: str = 'ARK_VISION_API_KEY'
+    local_base_url: str = ''
+    local_model: str = ''
+    local_api_key_env: str = ''
 
     def __post_init__(self):
         for name in ('dataset_root', 'maa_project_root', 'mastery_project_root',
                      'maa_install_dir', 'adb_path', 'output_dir'):
             setattr(self, name, Path(getattr(self, name)).resolve())
+        for name in ('local_base_url', 'local_model', 'local_api_key_env'):
+            if not isinstance(getattr(self, name), str):
+                raise ValueError(f'{name} must be text')
+            setattr(self, name, getattr(self, name).strip())
         if self.ldplayer_path:
             setattr(self, 'ldplayer_path', str(Path(self.ldplayer_path).resolve()))
         if type(self.ldplayer_index) is not int or self.ldplayer_index < -1:
@@ -42,6 +49,9 @@ class Config:
     def load(cls, path):
         path = Path(path).resolve()
         values = json.loads(path.read_text(encoding='utf-8-sig'))
+        if isinstance(values, dict):
+            if not isinstance(values.pop('_comment_local_model', ''), str):
+                raise ValueError('_comment_local_model must be text')
         if not isinstance(values, dict) or set(values) - {f.name for f in fields(cls)}:
             raise ValueError('Configuration must contain only documented non-secret fields')
         for name in ('dataset_root', 'maa_project_root', 'mastery_project_root',

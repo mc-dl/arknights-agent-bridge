@@ -151,10 +151,12 @@ def _parser():
     ask.add_argument('task')
     ask.add_argument('--allow-api', action='store_true', help='Allow billed model calls and sending requested screenshots to the endpoint')
     ask.add_argument('--screenshot', action='store_true', help='Attach a fresh BlueStacks image to the first request')
-    ask.add_argument('--base-url', default=os.environ.get('ARK_MODEL_BASE_URL', 'https://api.deepseek.com'))
-    ask.add_argument('--api-key-env', default=os.environ.get('ARK_MODEL_API_KEY_ENV', 'DEEPSEEK_API_KEY'),
-                     help='Environment variable that holds the endpoint credential')
-    ask.add_argument('--model', default=os.environ.get('ARK_MODEL_ID', 'deepseek-flash'))
+    ask.add_argument('--provider', choices=('cloud', 'local'), default=os.environ.get('ARK_MODEL_PROVIDER', 'cloud'))
+    ask.add_argument('--base-url')
+    ask.add_argument('--api-key-env', help='Credential environment variable name (empty for no Authorization)')
+    ask.add_argument('--model')
+    ask.add_argument('--model-tools', action=argparse.BooleanOptionalAction,
+                     help='Send function tool definitions (default: cloud only)')
     ask.add_argument('--max-rounds', type=int, default=6)
     ask.add_argument('--max-tool-calls', type=int, default=24)
     return parser
@@ -352,9 +354,14 @@ def main(argv=None):
                 from .evidence import summarize_run
                 result = summarize_run(Path(args.run_dir))
             elif args.command == 'ask':
-                client = ModelClient(ModelConfig(base_url=args.base_url, model_id=args.model,
-                                                 api_key_env=args.api_key_env), allow_api=True)
-                if cfg.vision_base_url and cfg.vision_model:
+                model_config = ModelConfig.from_provider(
+                    cfg, args.provider, base_url=args.base_url, model_id=args.model,
+                    api_key_env=args.api_key_env, send_tools=args.model_tools,
+                )
+                client = ModelClient(model_config, allow_api=True)
+                if args.provider == 'local':
+                    bridge.vision_client = client
+                elif cfg.vision_base_url and cfg.vision_model:
                     bridge.vision_client = ModelClient(ModelConfig(base_url=cfg.vision_base_url,
                         model_id=cfg.vision_model, api_key_env=cfg.vision_api_key_env), allow_api=True)
                 run = Agent(client, bridge, max_rounds=args.max_rounds, max_tool_calls=args.max_tool_calls).run(args.task, attach_observation=args.screenshot)
