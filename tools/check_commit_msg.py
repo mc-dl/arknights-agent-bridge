@@ -22,6 +22,7 @@ Bypass for genuinely trivial commits (use sparingly):
 from __future__ import annotations
 
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -29,6 +30,45 @@ SECTIONS = ("背景", "改动", "关键决策", "验证", "影响与风险", "�
 MIN_BODY_LINES = 3
 MIN_SECTIONS = 2
 MERGE = re.compile(r"^(Merge |Revert |fixup! |squash! )")
+# Files the message claims to have changed, e.g. docs/records/foo.md or tools/bar.py.
+PATH_IN_MESSAGE = re.compile(r"(?<![\w/.-])((?:docs|tools|server|datasets|tests|prompts|scripts|arkbridge)[/\\][\w./-]+\.(?:md|py|sh|json|jsonl|yml|yaml))")
+
+
+def mentioned_paths(message: str) -> list[str]:
+    """Return repository-relative paths the commit message refers to."""
+    seen: list[str] = []
+    for match in PATH_IN_MESSAGE.finditer(message):
+        path = match.group(1).replace("\\\\", "/")
+        if path not in seen:
+            seen.append(path)
+    return seen
+
+
+def staged_paths() -> list[str]:
+    """Paths staged for this commit; empty list when git is unavailable."""
+    try:
+        result = subprocess.run(
+            ["git", "diff", "--cached", "--name-only"],
+            capture_output=True, text=True, encoding="utf-8", timeout=10,
+        )
+        if result.returncode != 0:
+            return []
+        return [line.strip() for line in (result.stdout or "").splitlines() if line.strip()]
+    except (OSError, subprocess.SubprocessError):
+        return []
+
+
+def unstaged_mentions(message: str) -> list[str]:
+    """Mentioned paths that are not part of this commit.
+
+    A message that names a file it did not change makes history misleading: the reader
+    trusts the message, greps for that file in the diff, and finds nothing. We warn rather
+    than block because referencing another file can be legitimate context.
+    """
+    staged = set(staged_paths())
+    if not staged:
+        return []
+    return [path for path in mentioned_paths(message) if path not in staged]
 ALLOW_SHORT = ("chore: 修正错别字", "chore: bump version")
 
 
@@ -74,6 +114,13 @@ def main(argv: list[str]) -> int:
     message = path.read_text(encoding="utf-8", errors="replace")
     # Strip git comment lines so the template text does not count as a body.
     message = "\n".join(line for line in message.splitlines() if not line.startswith("#"))
+    missing = unstaged_mentions(message)
+    if missing:
+        print("提交信息提示：以下路径被正文提到，但不在本次改动中：", file=sys.stderr)
+        for path in missing:
+            print(f"  - {path}", file=sys.stderr)
+        print("（这是提醒，不阻止提交；若正文写错了文件请修正后再提交）", file=sys.stderr)
+
     problems = failures(message)
     if problems:
         print("提交被拒绝：描述不够详细（团队规范 docs/records/commit-style.md）", file=sys.stderr)
